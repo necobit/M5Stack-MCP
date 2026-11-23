@@ -42,7 +42,7 @@
   {
     "category": "accessory",
     "label": "Accessories (cables, mounts, power ...)",
-    "total": 117,
+    "total": 118,
     "eolCount": 38,
     "subcategories": [
       {
@@ -51,7 +51,7 @@
       },
       {
         "handle": "for-chain",
-        "count": 16
+        "count": 17
       },
       {
         "handle": "for-stack",
@@ -59,7 +59,7 @@
       },
       {
         "handle": "m5stack-new-arrival",
-        "count": 9
+        "count": 8
       },
       {
         "handle": "ai-hardware",
@@ -70,7 +70,7 @@
   {
     "category": "kit",
     "label": "Kits",
-    "total": 89,
+    "total": 90,
     "eolCount": 65,
     "subcategories": [
       {
@@ -83,6 +83,10 @@
       },
       {
         "handle": "m5stack-new-arrival",
+        "count": 2
+      },
+      {
+        "handle": "for-chain",
         "count": 1
       }
     ]

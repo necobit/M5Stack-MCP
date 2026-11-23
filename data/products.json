@@ -18,13 +18,13 @@
       {
         "sku": "A138",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_073570db-cf15-4b53-a5bd-d676f133777e.webp?v=1689837049",
@@ -156,7 +156,7 @@
         "sku": "A064",
         "title": "500mm-4 pcs a set",
         "price": "6.95",
-        "available": false
+        "available": true
       },
       {
         "sku": "A065",
@@ -207,13 +207,13 @@
       {
         "sku": "A050-B",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_a7438f9e-7b31-47fe-b320-4a2901a574d7.jpg?v=1613348562",
@@ -301,13 +301,13 @@
       {
         "sku": "A117",
         "title": "Default Title",
-        "price": "10.95",
+        "price": "9.31",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.95,
-      "max": 10.95,
+      "min": 9.31,
+      "max": 9.31,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_8dbda4cf-aae3-4537-8e6b-43b6d7dba2a5.jpg?v=1642754435",
@@ -339,13 +339,13 @@
       {
         "sku": "A089",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_d4e907e1-ce18-4315-841b-3225a20c6d77.jpg?v=1636102177",
@@ -377,13 +377,13 @@
       {
         "sku": "U131",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_1ce225cc-26ef-4e3e-9a57-bbf0864dcf9f.jpg?v=1636625881",
@@ -417,13 +417,13 @@
       {
         "sku": "M124",
         "title": "Default Title",
-        "price": "10.50",
+        "price": "8.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.5,
-      "max": 10.5,
+      "min": 8.4,
+      "max": 8.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_079641ad-78cb-4f17-898a-c30bac47e954.jpg?v=1664528415",
@@ -529,25 +529,25 @@
       {
         "sku": "A001",
         "title": "Male & Female Socket (10 Pairs)",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       },
       {
         "sku": "A001-C",
         "title": "Male Socket (10 PCS)",
-        "price": "4.95",
+        "price": "4.21",
         "available": true
       },
       {
         "sku": "A001-D",
         "title": "Female Socket (10 PCS)",
-        "price": "4.95",
+        "price": "4.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 7.95,
+      "min": 4.21,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/01_a0d5a676-88a5-4a3e-8137-d2f89fa2d248.jpg?v=1589156603",
@@ -587,13 +587,13 @@
       {
         "sku": "U020",
         "title": "Default Title",
-        "price": "2.50",
+        "price": "2.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.5,
-      "max": 2.5,
+      "min": 2,
+      "max": 2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_dab31082-fc2b-465c-9358-211e7a65fc36.jpg?v=1676450800",
@@ -729,13 +729,13 @@
       {
         "sku": "A053",
         "title": "Default Title",
-        "price": "3.99",
+        "price": "3.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.99,
-      "max": 3.99,
+      "min": 3.4,
+      "max": 3.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/30.jpg?v=1592180660",
@@ -807,13 +807,13 @@
       {
         "sku": "M138-V11",
         "title": "Default Title",
-        "price": "14.50",
+        "price": "11.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 14.5,
-      "max": 14.5,
+      "min": 11.6,
+      "max": 11.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_70ce7583-4847-410d-96c7-195e5540ac22.webp?v=1721362546",
@@ -847,13 +847,13 @@
       {
         "sku": "M121-V11",
         "title": "Default Title",
-        "price": "10.50",
+        "price": "8.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.5,
-      "max": 10.5,
+      "min": 8.4,
+      "max": 8.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_d8eaaaf4-5754-429e-a844-f3a0e430d318.webp?v=1693555226",
@@ -970,7 +970,7 @@
         "sku": "U097",
         "title": "Default Title",
         "price": "12.95",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -1019,13 +1019,13 @@
       {
         "sku": "A058",
         "title": "Default Title",
-        "price": "3.99",
+        "price": "3.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.99,
-      "max": 3.99,
+      "min": 3.2,
+      "max": 3.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/4_SIDES.jpg?v=1592180662",
@@ -1058,13 +1058,13 @@
       {
         "sku": "A054",
         "title": "Default Title",
-        "price": "3.99",
+        "price": "3.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.99,
-      "max": 3.99,
+      "min": 3.4,
+      "max": 3.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/45.jpg?v=1592180662",
@@ -1096,13 +1096,13 @@
       {
         "sku": "M122",
         "title": "Default Title",
-        "price": "16.95",
+        "price": "14.41",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 16.95,
-      "max": 16.95,
+      "min": 14.41,
+      "max": 14.41,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_37706cae-d90e-4e8c-bb7d-a8b0989bd1c0.jpg?v=1661505781",
@@ -1136,43 +1136,43 @@
       {
         "sku": "A034-G",
         "title": "5cm-10pcs",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       },
       {
         "sku": "A034",
         "title": "10cm-5pcs",
-        "price": "1.95",
+        "price": "1.66",
         "available": true
       },
       {
         "sku": "A034-B",
         "title": "20cm-5pcs",
-        "price": "2.59",
+        "price": "2.20",
         "available": true
       },
       {
         "sku": "A034-C",
         "title": "50cm-2pcs",
-        "price": "1.95",
+        "price": "1.66",
         "available": true
       },
       {
         "sku": "A034-D",
         "title": "100cm-1pcs",
-        "price": "1.95",
+        "price": "1.66",
         "available": true
       },
       {
         "sku": "A034-E",
         "title": "200cm-1pcs",
-        "price": "2.95",
+        "price": "2.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.95,
-      "max": 3.95,
+      "min": 1.66,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_86ab3aec-7779-4067-87b2-abb9a9cb947e.jpg?v=1666946172",
@@ -1214,13 +1214,13 @@
       {
         "sku": "A057",
         "title": "Default Title",
-        "price": "3.39",
+        "price": "2.72",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.39,
-      "max": 3.39,
+      "min": 2.72,
+      "max": 2.72,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/5_SIDES.jpg?v=1592180663",
@@ -1252,13 +1252,13 @@
       {
         "sku": "U125",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_a7dc088d-0d5c-45f9-8af1-0ccd9d834a38.jpg?v=1628468968",
@@ -1292,13 +1292,13 @@
       {
         "sku": "U095",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ac59ba26-ff54-43c2-86cc-ec1a63ef5ec7.jpg?v=1600043395",
@@ -1427,13 +1427,13 @@
       {
         "sku": "A056",
         "title": "Default Title",
-        "price": "3.39",
+        "price": "2.72",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.39,
-      "max": 3.39,
+      "min": 2.72,
+      "max": 2.72,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/6_SIDES.jpg?v=1592180663",
@@ -1465,13 +1465,13 @@
       {
         "sku": "U154",
         "title": "Default Title",
-        "price": "12.50",
+        "price": "10.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.5,
-      "max": 12.5,
+      "min": 10,
+      "max": 10,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_0718ab34-6259-4f89-9ecf-ded9aaa5818e.jpg?v=1668159947",
@@ -1507,13 +1507,13 @@
       {
         "sku": "U165",
         "title": "Default Title",
-        "price": "6.95",
+        "price": "5.91",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.95,
-      "max": 6.95,
+      "min": 5.91,
+      "max": 5.91,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_f452ef88-11ea-4049-9f18-86f5a43b41bb.webp?v=1691045052",
@@ -1640,13 +1640,13 @@
       {
         "sku": "U153",
         "title": "Default Title",
-        "price": "14.95",
+        "price": "12.71",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 14.95,
-      "max": 14.95,
+      "min": 12.71,
+      "max": 12.71,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_edc5fd51-8f61-441d-afca-b71d765f3cd6.jpg?v=1668764999",
@@ -1771,13 +1771,13 @@
       {
         "sku": "A160",
         "title": "Default Title",
-        "price": "12.95",
+        "price": "11.01",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.95,
-      "max": 12.95,
+      "min": 11.01,
+      "max": 11.01,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_591f44e5-643f-43e4-aa2f-9f14b40b8654.webp?v=1765512456",
@@ -1811,13 +1811,13 @@
       {
         "sku": "U164",
         "title": "Default Title",
-        "price": "10.50",
+        "price": "8.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.5,
-      "max": 10.5,
+      "min": 8.4,
+      "max": 8.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_821ab56b-98dd-4f02-a756-144bd4b3360c.webp?v=1688695214",
@@ -1899,13 +1899,13 @@
       {
         "sku": "U013-V11",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_0559c421-5971-42c1-9d9b-a785a45b717c.webp?v=1704436587",
@@ -1999,13 +1999,13 @@
       {
         "sku": "U220",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "9.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 9.46,
+      "max": 9.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/Chain_Add-on_Display_In_for_PoE-P4_1.webp?v=1786000383",
@@ -2037,13 +2037,13 @@
       {
         "sku": "U221",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "9.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 9.46,
+      "max": 9.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/Add-on_Display_Out_for_PoE-P4_2.webp?v=1786524878",
@@ -2114,7 +2114,7 @@
         "sku": "AI-002-8G",
         "title": "Default Title",
         "price": "215.00",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -2226,7 +2226,7 @@
         "sku": "AI-003-PRO",
         "title": "Default Title",
         "price": "399.00",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -2263,13 +2263,13 @@
       {
         "sku": "M133",
         "title": "Default Title",
-        "price": "24.90",
+        "price": "21.17",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 24.9,
-      "max": 24.9,
+      "min": 21.17,
+      "max": 21.17,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_fa3ad182-4e13-4cc0-b7a8-3e20ac2765c9.webp?v=1685071807",
@@ -2346,13 +2346,13 @@
       {
         "sku": "K131-V11",
         "title": "Default Title",
-        "price": "89.90",
+        "price": "85.41",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 89.9,
-      "max": 89.9,
+      "min": 85.41,
+      "max": 85.41,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_488d4e9f-02c4-4211-8bd2-7b6a7d36cdec.webp?v=1757645157",
@@ -2476,13 +2476,13 @@
       {
         "sku": "U005",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ea9fa9c7-b022-493b-9cb3-44faf60df464.jpg?v=1669171501",
@@ -2524,13 +2524,13 @@
       {
         "sku": "A055",
         "title": "Default Title",
-        "price": "3.99",
+        "price": "3.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.99,
-      "max": 3.99,
+      "min": 3.4,
+      "max": 3.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/ANY.jpg?v=1592180664",
@@ -2562,13 +2562,13 @@
       {
         "sku": "U194",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "7.13",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 7.13,
+      "max": 7.13,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_dc468562-fc4a-4421-a7db-6271071f54d5.webp?v=1739516611",
@@ -2872,13 +2872,13 @@
       {
         "sku": "K059-B",
         "title": "Default Title",
-        "price": "27.95",
+        "price": "23.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 27.95,
-      "max": 27.95,
+      "min": 23.76,
+      "max": 23.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_436e4c92-6a37-4d3c-832b-27b50da11362.webp?v=1720147337",
@@ -2915,13 +2915,13 @@
       {
         "sku": "C008-C",
         "title": "Default Title",
-        "price": "13.50",
+        "price": "12.15",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 13.5,
-      "max": 13.5,
+      "min": 12.15,
+      "max": 12.15,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_da8f77ce-1545-4a44-99c5-e82fd385cdc4.webp?v=1775210554",
@@ -2967,7 +2967,7 @@
         "sku": "C126-ECHO",
         "title": "Default Title",
         "price": "14.50",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -3144,13 +3144,13 @@
       {
         "sku": "K039",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_1873ecda-90c0-4862-81a2-e28a5ae0332d.jpg?v=1598833671",
@@ -3196,13 +3196,13 @@
       {
         "sku": "K042",
         "title": "Default Title",
-        "price": "26.90",
+        "price": "21.52",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 26.9,
-      "max": 26.9,
+      "min": 21.52,
+      "max": 21.52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_1d3627b2-8178-48ac-9971-858fabef1ac1.jpg?v=1598833680",
@@ -3249,13 +3249,13 @@
       {
         "sku": "K042-D",
         "title": "Default Title",
-        "price": "31.90",
+        "price": "25.52",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 31.9,
-      "max": 31.9,
+      "min": 25.52,
+      "max": 25.52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_38acf884-6536-4912-94b7-83fd29647c66.jpg?v=1607929895",
@@ -3339,13 +3339,13 @@
       {
         "sku": "C008",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "7.13",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 7.13,
+      "max": 7.13,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_2_c215b5d9-d41a-4ab8-ad54-b2531930f075.jpg?v=1655692122",
@@ -3393,13 +3393,13 @@
       {
         "sku": "A086",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_b22adc27-7db2-4555-af75-31e239b66aea.jpg?v=1598833682",
@@ -3444,13 +3444,13 @@
       {
         "sku": "C008-B-V11",
         "title": "Default Title",
-        "price": "14.95",
+        "price": "14.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 14.95,
-      "max": 14.95,
+      "min": 14.21,
+      "max": 14.21,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_96043dd5-8329-4af8-9ac1-9917c4894907.webp?v=1776397889",
@@ -3772,13 +3772,13 @@
       {
         "sku": "K055",
         "title": "Default Title",
-        "price": "28.90",
+        "price": "23.12",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 28.9,
-      "max": 28.9,
+      "min": 23.12,
+      "max": 23.12,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_edf17b10-a9c3-4e88-b753-5b0ca5a659ef.jpg?v=1615162944",
@@ -3919,13 +3919,13 @@
       {
         "sku": "T002",
         "title": "Default Title",
-        "price": "6.95",
+        "price": "5.91",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.95,
-      "max": 6.95,
+      "min": 5.91,
+      "max": 5.91,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_26bdd4ae-1ea9-4ad8-96ed-25626bf3898d.jpg?v=1598833668",
@@ -3967,13 +3967,13 @@
       {
         "sku": "T001",
         "title": "Default Title",
-        "price": "9.50",
+        "price": "7.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.5,
-      "max": 9.5,
+      "min": 7.6,
+      "max": 7.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_d804674e-5fac-43bd-9033-77a97e161636.jpg?v=1654851904",
@@ -4019,13 +4019,13 @@
       {
         "sku": "K044",
         "title": "Default Title",
-        "price": "17.50",
+        "price": "14.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 17.5,
-      "max": 17.5,
+      "min": 14,
+      "max": 14,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_1e557141-6f98-48a1-81b6-e75fcad15d0e.jpg?v=1598833677",
@@ -4143,13 +4143,13 @@
       {
         "sku": "A166",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_abb2cfaf-0b54-42f7-901b-4ff695386456.webp?v=1775788860",
@@ -4181,13 +4181,13 @@
       {
         "sku": "A133-B",
         "title": "Default Title",
-        "price": "16.95",
+        "price": "14.41",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 16.95,
-      "max": 16.95,
+      "min": 14.41,
+      "max": 14.41,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_931d997c-42e2-4f0c-bd14-bfc723c97898.webp?v=1718936666",
@@ -4219,13 +4219,13 @@
       {
         "sku": "A151",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.66",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.66,
+      "max": 5.66,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_a855f5cf-3e4c-4f03-a33e-8f9f4acaf4c4.webp?v=1743594104",
@@ -4259,13 +4259,13 @@
       {
         "sku": "A103",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_578a4712-14b9-4498-8bec-1b6284dde417.webp?v=1702007843",
@@ -4299,13 +4299,13 @@
       {
         "sku": "A115",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "16.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 16.96,
+      "max": 16.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_b99128bf-8fd4-47a2-b2ac-63c315f967ef.webp?v=1731047173",
@@ -4340,13 +4340,13 @@
       {
         "sku": "A152-CN470",
         "title": "Default Title",
-        "price": "22.90",
+        "price": "18.32",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 22.9,
-      "max": 22.9,
+      "min": 18.32,
+      "max": 18.32,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_e53e294a-ac62-4a48-a6bf-ec1559a8df81.webp?v=1744885702",
@@ -4381,13 +4381,13 @@
       {
         "sku": "A152-EU868",
         "title": "Default Title",
-        "price": "22.90",
+        "price": "18.32",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 22.9,
-      "max": 22.9,
+      "min": 18.32,
+      "max": 18.32,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_462c9651-325b-4cb4-bb1f-09719ff62bfc.webp?v=1744885862",
@@ -4422,13 +4422,13 @@
       {
         "sku": "A152-US915",
         "title": "Default Title",
-        "price": "22.90",
+        "price": "18.32",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 22.9,
-      "max": 22.9,
+      "min": 18.32,
+      "max": 18.32,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_979ed659-20ef-4af5-b03e-7146fa2ae8eb.webp?v=1744948528",
@@ -4463,13 +4463,13 @@
       {
         "sku": "A106-V21",
         "title": "Default Title",
-        "price": "17.95",
+        "price": "15.26",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 17.95,
-      "max": 17.95,
+      "min": 15.26,
+      "max": 15.26,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_e5df5be2-927e-4cfc-94ee-cdf6b85e4719.webp?v=1768528654",
@@ -4508,13 +4508,13 @@
       {
         "sku": "A149",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.66",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.66,
+      "max": 5.66,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_9a9a1204-2bb2-4fe2-85fb-a23158a9c153.webp?v=1775211073",
@@ -4584,13 +4584,13 @@
       {
         "sku": "A134-V2",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_ed4c93f5-15f5-48f0-beda-acdee1f2cf93.webp?v=1751526632",
@@ -4622,13 +4622,13 @@
       {
         "sku": "A092",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_94b38643-3354-41e4-b2a6-92f9496cf5b8.webp?v=1705646250",
@@ -4742,13 +4742,13 @@
       {
         "sku": "A090-V12",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6bc295d9-fd58-4b47-adb0-4b11b3d1bd36.webp?v=1749117312",
@@ -4784,13 +4784,13 @@
       {
         "sku": "A091",
         "title": "Default Title",
-        "price": "18.50",
+        "price": "14.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 18.5,
-      "max": 18.5,
+      "min": 14.8,
+      "max": 14.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_3eae4fcd-b8cd-4127-ab7a-cac1800f199c.webp?v=1702623938",
@@ -4822,13 +4822,13 @@
       {
         "sku": "A130",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.98",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.98,
+      "max": 2.98,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_44dfb54a-c9a8-427d-8543-e6475a50955d.webp?v=1684402400",
@@ -4866,13 +4866,13 @@
       {
         "sku": "A077",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_dd150eb1-665f-4f66-9176-80ab88d9b190.jpg?v=1598833666",
@@ -4912,13 +4912,13 @@
       {
         "sku": "A114",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_7a6bca07-ac6b-4e63-8df2-0504532aafad.webp?v=1702624182",
@@ -4994,13 +4994,13 @@
       {
         "sku": "A131",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_0bd564e9-7d66-4d93-a990-3a27b54e8230.webp?v=1691044592",
@@ -5034,13 +5034,13 @@
       {
         "sku": "A098",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6ac7cb3f-6d39-4024-9f93-27f28317abe6.webp?v=1698992465",
@@ -5072,13 +5072,13 @@
       {
         "sku": "A132",
         "title": "Default Title",
-        "price": "8.95",
+        "price": "7.61",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.95,
-      "max": 8.95,
+      "min": 7.61,
+      "max": 7.61,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_9689efa2-16df-4f26-b1df-34222c9d9df0.webp?v=1699597531",
@@ -5110,13 +5110,13 @@
       {
         "sku": "A135",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_ba3659b5-b82d-4e70-9baf-8e91e1761a7b.webp?v=1700201756",
@@ -5148,13 +5148,13 @@
       {
         "sku": "A163",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.51,
+      "max": 2.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_5b9dc591-6a61-4dd0-882c-45a0bc3c825c.webp?v=1763691158",
@@ -5188,13 +5188,13 @@
       {
         "sku": "A161",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_ba0aacf2-300d-4e9a-9557-14ec20dd33fd.webp?v=1763690236",
@@ -5270,13 +5270,13 @@
       {
         "sku": "C124",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "7.13",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 7.13,
+      "max": 7.13,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_a974a380-b3f8-4d2a-bce0-2f1ff172eb4c.webp?v=1675390141",
@@ -5392,13 +5392,13 @@
       {
         "sku": "C126-CAM",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "18.16",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 18.16,
+      "max": 18.16,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_517bccc1-4f0f-4c44-8eb8-3cd661b29f89.webp?v=1726804739",
@@ -5560,13 +5560,13 @@
       {
         "sku": "K125",
         "title": "Default Title",
-        "price": "12.50",
+        "price": "11.38",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.5,
-      "max": 12.5,
+      "min": 11.38,
+      "max": 11.38,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_a2fbdd96-87db-4b09-8513-434d4859141e.webp?v=1685590451",
@@ -5638,13 +5638,13 @@
       {
         "sku": "U197",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_ba6bd94e-af93-42c0-8175-9632141999f7.webp?v=1750343822",
@@ -5773,13 +5773,13 @@
       {
         "sku": "K038-B",
         "title": "Default Title",
-        "price": "45.00",
+        "price": "36.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 45,
-      "max": 45,
+      "min": 36,
+      "max": 36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_3b78d418-2875-4b2a-85cb-983733ba4d7b.jpg?v=1655460431",
@@ -5909,13 +5909,13 @@
       {
         "sku": "K014-E",
         "title": "Default Title",
-        "price": "79.90",
+        "price": "72.71",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 79.9,
-      "max": 79.9,
+      "min": 72.71,
+      "max": 72.71,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4112916f-dc8a-4600-8745-84f8bc85c437.jpg?v=1659085209",
@@ -6002,13 +6002,13 @@
       {
         "sku": "U090-B",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_b6b0a8d0-512b-4dba-9345-e135340335a0.jpg?v=1668159686",
@@ -6102,13 +6102,13 @@
       {
         "sku": "A122",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ba19cb58-cf68-4346-b53f-cefaf6b6459f.jpg?v=1660288972",
@@ -6143,13 +6143,13 @@
       {
         "sku": "A179",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/Base_Dual_16340_1400mAh_1.webp?v=1786525097",
@@ -6231,13 +6231,13 @@
       {
         "sku": "K025-B",
         "title": "Default Title",
-        "price": "9.50",
+        "price": "7.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.5,
-      "max": 9.5,
+      "min": 7.6,
+      "max": 7.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_6facf789-ce7b-41cd-9ce4-a5f2a36caee2.jpg?v=1667550634",
@@ -6329,13 +6329,13 @@
       {
         "sku": "K037",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "16.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 16.96,
+      "max": 16.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_c8521366-72b2-4d19-8912-b25beb898e9e.jpg?v=1598833662",
@@ -6525,13 +6525,13 @@
       {
         "sku": "A016",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/20200514165740.jpg?v=1623225602",
@@ -6572,13 +6572,13 @@
       {
         "sku": "M002",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.36,
+      "max": 6.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/BATTERY.jpg?v=1600150742",
@@ -6620,13 +6620,13 @@
       {
         "sku": "M120",
         "title": "Default Title",
-        "price": "10.50",
+        "price": "8.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.5,
-      "max": 10.5,
+      "min": 8.4,
+      "max": 8.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_02373e11-64e7-4f8c-8f45-20910586958f.jpg?v=1651224501",
@@ -6658,13 +6658,13 @@
       {
         "sku": "A104",
         "title": "Default Title",
-        "price": "2.50",
+        "price": "2.13",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.5,
-      "max": 2.5,
+      "min": 2.13,
+      "max": 2.13,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/01_3e6e72ba-e542-4cfd-bb74-c121158e1669.jpg?v=1625444769",
@@ -6734,13 +6734,13 @@
       {
         "sku": "U181",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6f5d790b-a641-4b70-afeb-1f44c1e1944a.webp?v=1712887649",
@@ -6824,13 +6824,13 @@
       {
         "sku": "A011-B",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_23339bb3-c0ba-4163-8b49-6426b4523562.jpg?v=1599036181",
@@ -6918,13 +6918,13 @@
       {
         "sku": "K033-C",
         "title": "Default Title",
-        "price": "56.00",
+        "price": "44.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 56,
-      "max": 56,
+      "min": 44.8,
+      "max": 44.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_a1389bca-09a8-4677-96e2-4b06cf9576c8.webp?v=1711697649",
@@ -6966,13 +6966,13 @@
       {
         "sku": "M024",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.51,
+      "max": 2.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_7cf8853f-8d67-4c44-b67a-f89912db018d.jpg?v=1598833570",
@@ -7050,13 +7050,13 @@
       {
         "sku": "U192",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6a7f5084-44bb-41e4-ae00-3b5bd03fa86c.webp?v=1732860836",
@@ -7092,13 +7092,13 @@
       {
         "sku": "U191",
         "title": "Default Title",
-        "price": "21.50",
+        "price": "17.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 21.5,
-      "max": 21.5,
+      "min": 17.2,
+      "max": 17.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_d57add0c-cf30-49d2-a88f-925e92a106f4.webp?v=1736490722",
@@ -7224,13 +7224,13 @@
       {
         "sku": "A157",
         "title": "Default Title",
-        "price": "32.90",
+        "price": "26.32",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 32.9,
-      "max": 32.9,
+      "min": 26.32,
+      "max": 26.32,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2f2ca0d1-d2af-44f5-85ed-20be5ab253f1.webp?v=1750996935",
@@ -7262,13 +7262,13 @@
       {
         "sku": "U085",
         "title": "Default Title",
-        "price": "11.95",
+        "price": "10.16",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 11.95,
-      "max": 11.95,
+      "min": 10.16,
+      "max": 10.16,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_79db1e23-6067-44e7-97b6-49904ab4eda8.jpg?v=1598833698",
@@ -7299,9 +7299,7 @@
     "sku": "U219",
     "category": "accessory",
     "formFactor": "ACCESSORY",
-    "subcategories": [
-      "m5stack-new-arrival"
-    ],
+    "subcategories": [],
     "tags": [
       "FOR-CARDPUTER-ADV-WIRELESS"
     ],
@@ -7350,13 +7348,13 @@
       {
         "sku": "U214",
         "title": "Default Title",
-        "price": "14.50",
+        "price": "13.78",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 14.5,
-      "max": 14.5,
+      "min": 13.78,
+      "max": 13.78,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_d1a8dabd-046d-44fc-8ad3-a22f784133a6.webp?v=1766657309",
@@ -7486,13 +7484,13 @@
       {
         "sku": "U035-B",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_3e64d88a-f923-4dd1-b1bf-fe3850cd25d9.jpg?v=1659688418",
@@ -7538,13 +7536,13 @@
       {
         "sku": "U215",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_b80833d5-1c93-417e-b1e8-fb0a6c8f4a2f.webp?v=1775182532",
@@ -7697,13 +7695,13 @@
       {
         "sku": "U102",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_21bccb90-6224-4c57-b4b2-28482c24302a.jpg?v=1615767828",
@@ -7747,13 +7745,13 @@
       {
         "sku": "U208",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_8574b431-3314-480d-914c-55c77bab99d4.webp?v=1766114201",
@@ -7790,13 +7788,13 @@
       {
         "sku": "U210",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_4d2c8e8c-c754-4428-b6d5-484c6d0dca78.webp?v=1766656965",
@@ -7830,13 +7828,13 @@
       {
         "sku": "A155",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "4.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 4.76,
+      "max": 4.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_53fc6926-380c-447a-90d3-7b7afc0ca088.webp?v=1749778721",
@@ -7870,17 +7868,61 @@
       {
         "sku": "U224",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/Chain_Buzzer_16.webp?v=1784857258",
     "url": "https://shop.m5stack.com/products/chain-buzzer",
+    "docs": null,
+    "connectivity": {
+      "grove": [
+        "A"
+      ],
+      "interfaces": [
+        "UART"
+      ],
+      "i2cAddress": null,
+      "source": "extracted"
+    }
+  },
+  {
+    "handle": "chain-captain-dev-kit-esp32-s3",
+    "shopifyId": 9779308134657,
+    "title": "Chain Captain Dev Kit (ESP32-S3)",
+    "eol": false,
+    "sku": "C160",
+    "category": "kit",
+    "formFactor": "STANDALONE",
+    "subcategories": [
+      "for-chain",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "ESP32-S3",
+      "FOR-CHAIN-HMI"
+    ],
+    "descriptionText": "Chain Captain is a multifunctional programmable controller in the M5Stack Chain series. It combines a color display, button controls, audio input and output, motion sensing, and infrared transmission and reception. It is powered by an ESP32-S3R8 with a 240MHz Xtensa® 32-bit LX7 dual-core processor, 16MB Flash, and 8MB PSRAM, and supports 2.4 GHz Wi-Fi.\n The 1.54-inch 240 x 240 color LCD, three user buttons, power button, and RGB LED provide a graphical interface and status feedback. The audio system combines an ES8311 codec, an analog MEMS microphone, an AW8737A amplifier, and a 1W @ 8Ω speaker for audio capture, playback, and voice interaction. The built-in BMI270 6-axis IMU detects motion and orientation. The RX8130CE real-time clock supports timekeeping, alarms, and interrupt wake-up. The infrared transmitter and receiver enable remote control and communication with other devices.\n Chain Captain has a built-in 800mAh battery. Its M5PM1 + M5IOE1 multi-level power management system controls power to individual modules and supports standby, deep sleep, and external interrupt wake-up. The device provides one Chain port and one Grove port, both using HY2.0-4P connectors, as well as an Ext.Port (2.54-15P) expansion bus. It supports multiple DC 5V input sources. As a Chain Bus master, it can connect to and control daisy-chained nodes over the Chain port's UART bus. Applications include portable control terminals, desktop interfaces, smart home controllers, infrared remote control",
+    "variants": [
+      {
+        "sku": "C160",
+        "title": "Default Title",
+        "price": "35.00",
+        "available": true
+      }
+    ],
+    "priceRange": {
+      "min": 35,
+      "max": 35,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/C160_Chain_Captain_Dev_Kit_ESP32-S3_15.webp?v=1795145603",
+    "url": "https://shop.m5stack.com/products/chain-captain-dev-kit-esp32-s3",
     "docs": null,
     "connectivity": {
       "grove": [
@@ -7953,17 +7995,60 @@
       {
         "sku": "U207",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6a93e6ec-0819-4e6e-8e30-c1d197707d85.webp?v=1766112779",
     "url": "https://shop.m5stack.com/products/chain-encoder-stm32g031",
+    "docs": null,
+    "connectivity": {
+      "grove": [
+        "A"
+      ],
+      "interfaces": [
+        "UART"
+      ],
+      "i2cAddress": null,
+      "source": "extracted"
+    }
+  },
+  {
+    "handle": "chain-env-with-temperature-humidity-air-pressure-sensor-aht2-spa06-003",
+    "shopifyId": 9779306627329,
+    "title": "Chain ENV with Temperature Humidity Air Pressure Sensor (AHT2+SPA06-003)",
+    "eol": false,
+    "sku": "U234",
+    "category": "accessory",
+    "formFactor": "ACCESSORY",
+    "subcategories": [
+      "for-chain",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "FOR-CHAIN-SENSOR"
+    ],
+    "descriptionText": "Chain ENV is an environmental sensing node in the M5Stack Chain series. It integrates the AHT20 temperature and humidity sensor and the SPA06 barometric pressure sensor, providing air temperature, relative humidity, atmospheric pressure, and calculated altitude data in one compact node. It also includes a programmable RGB LED for status indication. For example, when the temperature or humidity exceeds the configured threshold and triggers an alarm, the indicator LED turns red.\n Chain ENV integrates an STM32G031G8U6 main controller and uses a UART serial daisy-chain communication protocol. With two HY2.0-4P expansion interfaces, it can be daisy-chained with additional Chain series devices to build richer interactive and monitoring applications. It is suitable for environmental monitoring, smart home, weather stations, altitude tracking, and other applications.\n Features\n M5Stack Chain series\n AHT20 temperature and humidity sensor\n Temperature accuracy: ±0.5 °C\n Humidity accuracy: ±5 %RH\n SPA06 barometric pressure sensor\n Pressure accuracy: ±0.3 hPa\n Altitude accuracy: ±1 m\n Altitude measurement with sea-level pressure calibration\n Calibrate using the local sea-level pressure value\n Calibrate using the current altitude\n 1x RGB LED\n 2x HY2.0-4P expansion interfaces for extending Chain series devices\n Includes\n 1 x Chain ENV\n 1 x Chain Bridge\n Applications\n Environmental monitoring / weather station\n Smart agriculture\n Smart home control\n Mountaineering altitude tracking\n Specifi",
+    "variants": [
+      {
+        "sku": "U234",
+        "title": "Default Title",
+        "price": "8.95",
+        "available": true
+      }
+    ],
+    "priceRange": {
+      "min": 8.95,
+      "max": 8.95,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/U234_Chain_ENV_with_Temperature_Humidity_Air_Pressure_Sensor_1.webp?v=1795145255",
+    "url": "https://shop.m5stack.com/products/chain-env-with-temperature-humidity-air-pressure-sensor-aht2-spa06-003",
     "docs": null,
     "connectivity": {
       "grove": [
@@ -7996,7 +8081,7 @@
         "sku": "U205",
         "title": "Default Title",
         "price": "7.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -8037,13 +8122,13 @@
       {
         "sku": "U206",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_88ed8000-a3c8-4d82-b763-02e20d492848.webp?v=1763088458",
@@ -8123,13 +8208,13 @@
       {
         "sku": "U217",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/Chain_Mono_Matrix_with_8x8_LEDs_White_11.webp?v=1786526903",
@@ -8165,13 +8250,13 @@
       {
         "sku": "U211",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2d168f0b-bc65-4374-8013-1059514b2014.webp?v=1766656539",
@@ -8205,13 +8290,13 @@
       {
         "sku": "U225",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/Chain_PIR_STM32G031_2.webp?v=1785469041",
@@ -8247,13 +8332,13 @@
       {
         "sku": "A154",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "4.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 4.76,
+      "max": 4.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_461a3073-e8fc-4bc8-a89b-d5313febded2.webp?v=1749778541",
@@ -8287,13 +8372,13 @@
       {
         "sku": "U218",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "9.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 9.46,
+      "max": 9.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/Chain_RGB_Matrix_with_8x8_LEDs_11.webp?v=1786525912",
@@ -8373,13 +8458,13 @@
       {
         "sku": "U209",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_c1ca34cc-3700-4267-9ff9-db0ce8dd7ba4.webp?v=1767923921",
@@ -8415,13 +8500,13 @@
       {
         "sku": "U103",
         "title": "Default Title",
-        "price": "33.90",
+        "price": "27.12",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 33.9,
-      "max": 33.9,
+      "min": 27.12,
+      "max": 27.12,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_bc129b85-8492-4952-bf84-8cef984f579e.jpg?v=1662106622",
@@ -8455,13 +8540,13 @@
       {
         "sku": "U104",
         "title": "Default Title",
-        "price": "45.90",
-        "available": false
+        "price": "36.72",
+        "available": true
       }
     ],
     "priceRange": {
-      "min": 45.9,
-      "max": 45.9,
+      "min": 36.72,
+      "max": 36.72,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_819b1fb9-29f2-43fa-8264-9e71746066ab.jpg?v=1669361511",
@@ -8495,13 +8580,13 @@
       {
         "sku": "U009",
         "title": "Default Title",
-        "price": "11.50",
+        "price": "9.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 11.5,
-      "max": 11.5,
+      "min": 9.2,
+      "max": 9.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ac3cd492-69c6-47c5-9618-7d98aac89524.jpg?v=1590366202",
@@ -8823,13 +8908,13 @@
       {
         "sku": "M031-A",
         "title": "Default Title",
-        "price": "79.00",
+        "price": "63.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 79,
-      "max": 79,
+      "min": 63.2,
+      "max": 63.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_606de91f-f400-46b5-9c5d-380002fb3d2b.webp?v=1689322821",
@@ -8872,13 +8957,13 @@
       {
         "sku": "M031-B",
         "title": "Default Title",
-        "price": "34.90",
+        "price": "27.92",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 34.9,
-      "max": 34.9,
+      "min": 27.92,
+      "max": 27.92,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_e4f00a1c-1675-4ea3-923a-3dca855efec9.jpg?v=1598833696",
@@ -8922,7 +9007,7 @@
         "sku": "M033",
         "title": "Default Title",
         "price": "14.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -8969,13 +9054,13 @@
       {
         "sku": "M031-Z",
         "title": "Default Title",
-        "price": "26.90",
+        "price": "21.52",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 26.9,
-      "max": 26.9,
+      "min": 21.52,
+      "max": 21.52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ab5bce25-a7ee-4815-8ff7-0b1f39605ecd.jpg?v=1618791798",
@@ -9018,13 +9103,13 @@
       {
         "sku": "M011",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/COMMU.jpg?v=1566377183",
@@ -9070,13 +9155,13 @@
       {
         "sku": "A099",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_c9d9d8da-0a5a-4e3e-89e1-323c79487809.jpg?v=1616977744",
@@ -9118,25 +9203,25 @@
       {
         "sku": "A039",
         "title": "Grove 2 Servo",
-        "price": "5.50",
+        "price": "4.68",
         "available": true
       },
       {
         "sku": "A040",
         "title": "Grove 2 Grove",
-        "price": "1.95",
+        "price": "1.66",
         "available": true
       },
       {
         "sku": "A046",
         "title": "Grove 2 Pin",
-        "price": "2.50",
+        "price": "2.13",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.95,
-      "max": 5.5,
+      "min": 1.66,
+      "max": 4.68,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/2GROVE.jpg?v=1566377184",
@@ -9178,13 +9263,13 @@
       {
         "sku": "A140",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2073a6a9-f989-422e-9fe2-696aa2f77108.webp?v=1701411657",
@@ -9218,13 +9303,13 @@
       {
         "sku": "A002",
         "title": "Default Title",
-        "price": "1.59",
+        "price": "1.28",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.59,
-      "max": 1.59,
+      "min": 1.28,
+      "max": 1.28,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/PROTO-Z.54.jpg?v=1598833609",
@@ -9304,13 +9389,13 @@
       {
         "sku": "U124",
         "title": "Default Title",
-        "price": "5.50",
+        "price": "4.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.5,
-      "max": 5.5,
+      "min": 4.4,
+      "max": 4.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_f0490b9c-29b3-4104-8275-f69e1c79424b.jpg?v=1627863923",
@@ -9382,13 +9467,13 @@
       {
         "sku": "U012-B",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_b825cf48-967d-42f0-9353-2703b4c0f080.webp?v=1704886584",
@@ -9482,13 +9567,13 @@
       {
         "sku": "U105",
         "title": "Default Title",
-        "price": "28.50",
+        "price": "22.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 28.5,
-      "max": 28.5,
+      "min": 22.8,
+      "max": 22.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ba547a0e-1192-427c-8a36-60c861899734.jpg?v=1612138925",
@@ -9616,31 +9701,31 @@
       {
         "sku": "A093",
         "title": "30 LED/0.5m",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       },
       {
         "sku": "A093-B",
         "title": "60 LED/m",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       },
       {
         "sku": "A093-C",
         "title": "120 LED/2m",
-        "price": "14.50",
+        "price": "12.33",
         "available": true
       },
       {
         "sku": "A093-D",
         "title": "300 LED/5m",
-        "price": "30.50",
+        "price": "25.93",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 30.5,
+      "min": 5.06,
+      "max": 25.93,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_babe6b5b-369d-4767-8121-d37beb3fa261.jpg?v=1609724151",
@@ -9684,13 +9769,13 @@
       {
         "sku": "M132",
         "title": "Default Title",
-        "price": "8.95",
+        "price": "7.61",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.95,
-      "max": 8.95,
+      "min": 7.61,
+      "max": 7.61,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_80197db0-2c26-42ea-a872-73237aa08ddb.webp?v=1686737335",
@@ -9842,13 +9927,13 @@
       {
         "sku": "U136",
         "title": "Default Title",
-        "price": "5.50",
+        "price": "4.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.5,
-      "max": 5.5,
+      "min": 4.4,
+      "max": 4.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_52bf9ecb-6169-45cb-b717-27c1f527bc7d.jpg?v=1641457239",
@@ -9924,13 +10009,13 @@
       {
         "sku": "U183",
         "title": "Default Title",
-        "price": "6.95",
+        "price": "5.91",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.95,
-      "max": 6.95,
+      "min": 5.91,
+      "max": 5.91,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_fc317bd3-08d3-4378-a1d0-f5b511c5e29f.webp?v=1724394439",
@@ -10007,13 +10092,13 @@
       {
         "sku": "U019",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_b9b80ab1-59cc-4e30-9f60-757c7f77187a.jpg?v=1598833598",
@@ -10106,13 +10191,13 @@
       {
         "sku": "A167",
         "title": "Default Title",
-        "price": "24.50",
+        "price": "19.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 24.5,
-      "max": 24.5,
+      "min": 19.6,
+      "max": 19.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_30242a9a-6f05-4a1c-a10d-df1752d1a572.webp?v=1775210960",
@@ -10234,13 +10319,13 @@
       {
         "sku": "U135",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_96df0d7b-e936-44e3-b9c8-a98efe7d26ea.jpg?v=1640940117",
@@ -10325,13 +10410,13 @@
       {
         "sku": "U001-C",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.66",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.66,
+      "max": 5.66,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_c0de294c-761b-45d0-9098-fe75effe7f49.jpg?v=1627863922",
@@ -10425,13 +10510,13 @@
       {
         "sku": "U169",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "16.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 16.96,
+      "max": 16.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_981112a5-9277-4456-830c-fc0c30046ef4.webp?v=1694053035",
@@ -10600,13 +10685,13 @@
       {
         "sku": "K001-V27",
         "title": "Default Title",
-        "price": "39.90",
+        "price": "36.31",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 39.9,
-      "max": 39.9,
+      "min": 36.31,
+      "max": 36.31,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_f8420854-036a-4ed3-b4fd-50c665f6c004.webp?v=1683539382",
@@ -10700,13 +10785,13 @@
       {
         "sku": "A105",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "7.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 7.96,
+      "max": 7.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_73ddb29a-fe34-47d1-ba29-07c9d7045194.jpg?v=1626654361",
@@ -10739,13 +10824,13 @@
       {
         "sku": "U138",
         "title": "Default Title",
-        "price": "25.90",
+        "price": "20.72",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 25.9,
-      "max": 25.9,
+      "min": 20.72,
+      "max": 20.72,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_09bd7ae9-549c-4418-902a-b31340da47f3.jpg?v=1648805199",
@@ -10829,13 +10914,13 @@
       {
         "sku": "M141",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_a4cacebf-0cb2-4d70-bfd1-d444fc18a104.webp?v=1738916030",
@@ -10868,13 +10953,13 @@
       {
         "sku": "U195",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_0aec6c77-8358-4225-8fcd-a80b07191260.webp?v=1741938763",
@@ -10912,7 +10997,7 @@
         "sku": "U082-F",
         "title": "Default Title",
         "price": "19.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -10963,13 +11048,13 @@
       {
         "sku": "U082",
         "title": "Default Title",
-        "price": "15.95",
+        "price": "13.56",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 15.95,
-      "max": 15.95,
+      "min": 13.56,
+      "max": 13.56,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4664bec9-3e2d-4325-a624-c691a9a6705f.jpg?v=1601857649",
@@ -11112,13 +11197,13 @@
       {
         "sku": "U161",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_20c8ea56-b2bf-479d-9a43-4ca2f0211f92.webp?v=1683800926",
@@ -11154,13 +11239,13 @@
       {
         "sku": "U011-B",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_f1a357dd-01f7-44c6-aac8-81850a61f26c.jpg?v=1651831918",
@@ -11206,13 +11291,13 @@
       {
         "sku": "M123",
         "title": "Default Title",
-        "price": "6.95",
+        "price": "5.91",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.95,
-      "max": 6.95,
+      "min": 5.91,
+      "max": 5.91,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_b5b659ba-a076-4a0a-b10e-0c9df79e050e.webp?v=1770283948",
@@ -11300,13 +11385,13 @@
       {
         "sku": "U123",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_b8a3485c-bd54-48ab-8a1b-3801bf3e8a8b.jpg?v=1629678153",
@@ -11430,13 +11515,13 @@
       {
         "sku": "U008",
         "title": "Default Title",
-        "price": "22.90",
+        "price": "18.32",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 22.9,
-      "max": 22.9,
+      "min": 18.32,
+      "max": 18.32,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_b46ad4ed-9678-4052-b87a-378b89c95bfd.jpg?v=1598833611",
@@ -11618,13 +11703,13 @@
       {
         "sku": "U152",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.51,
+      "max": 2.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_cf4df959-6c2d-47d4-bd7d-493b914d3d03.jpg?v=1666343451",
@@ -11699,13 +11784,13 @@
       {
         "sku": "A013",
         "title": "Default Title",
-        "price": "3.39",
+        "price": "2.72",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.39,
-      "max": 3.39,
+      "min": 2.72,
+      "max": 2.72,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/FRAME.jpg?v=1566377197",
@@ -11745,13 +11830,13 @@
       {
         "sku": "U158-B",
         "title": "Default Title",
-        "price": "21.50",
+        "price": "19.35",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 21.5,
-      "max": 21.5,
+      "min": 19.35,
+      "max": 19.35,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_9e21c375-9057-4e15-820d-f49c1a30e394.webp?v=1694757560",
@@ -11874,13 +11959,13 @@
       {
         "sku": "M135",
         "title": "Default Title",
-        "price": "45.00",
+        "price": "40.50",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 45,
-      "max": 45,
+      "min": 40.5,
+      "max": 40.5,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6565a5b1-9cf8-4ad1-bb3d-d63cbcd544ed.webp?v=1693554917",
@@ -11966,13 +12051,13 @@
       {
         "sku": "M025-B",
         "title": "Default Title",
-        "price": "15.50",
+        "price": "12.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 15.5,
-      "max": 15.5,
+      "min": 12.4,
+      "max": 12.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_dcb0f675-50b5-40f3-9a7c-28dc33c752b7.jpg?v=1601857651",
@@ -12019,13 +12104,13 @@
       {
         "sku": "U032-V11",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_c69fdacb-10dc-41da-bad9-884fd9687831.webp?v=1731039966",
@@ -12069,13 +12154,13 @@
       {
         "sku": "U190",
         "title": "Default Title",
-        "price": "12.50",
+        "price": "10.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.5,
-      "max": 12.5,
+      "min": 10,
+      "max": 10,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_3df4aded-e3a1-4f68-8b9c-51f4e967d4e9.webp?v=1732257752",
@@ -12200,7 +12285,7 @@
         "sku": "M003-V21",
         "title": "Default Title",
         "price": "13.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -12247,13 +12332,13 @@
       {
         "sku": "M035",
         "title": "Default Title",
-        "price": "29.90",
+        "price": "23.92",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 29.9,
-      "max": 29.9,
+      "min": 23.92,
+      "max": 23.92,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_93ad3ed3-4f50-44e7-aac3-f7425e413383.jpg?v=1611306012",
@@ -12345,13 +12430,13 @@
       {
         "sku": "A162",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_38c02056-52fa-4b05-872d-fad1ef83ef30.webp?v=1763690844",
@@ -12385,13 +12470,13 @@
       {
         "sku": "A118",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_0a78b986-c2d9-4dae-8b14-e217430b3feb.jpg?v=1639730159",
@@ -12425,13 +12510,13 @@
       {
         "sku": "U039-B",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/GROVE-T.jpg?v=1566377200",
@@ -12475,13 +12560,13 @@
       {
         "sku": "A150",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_09205487-6f86-4111-845f-2e545cf09ef9.webp?v=1735278837",
@@ -12515,13 +12600,13 @@
       {
         "sku": "A096",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_a12cb37d-7bf3-4336-8bcf-276172f8087b.jpg?v=1656673175",
@@ -12555,13 +12640,13 @@
       {
         "sku": "U148",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_8049f19d-1348-40e8-92b1-e497d7915503.jpg?v=1660898826",
@@ -12642,13 +12727,13 @@
       {
         "sku": "A111",
         "title": "Default Title",
-        "price": "0.95",
+        "price": "0.81",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 0.95,
-      "max": 0.95,
+      "min": 0.81,
+      "max": 0.81,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_cb936f9e-8d89-4496-8f51-d08a5aa25d32.jpg?v=1626049484",
@@ -12680,13 +12765,13 @@
       {
         "sku": "U160-V11",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_120c8764-cce9-4e3d-a476-d8fefb401918.webp?v=1691658203",
@@ -12766,13 +12851,13 @@
       {
         "sku": "U084",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_dce1afae-e774-4ea9-87e5-60529298deb2.jpg?v=1669171608",
@@ -12815,13 +12900,13 @@
       {
         "sku": "A045",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_102af043-2b48-4460-bb28-ce531a5bdd55.jpg?v=1585282027",
@@ -12865,13 +12950,13 @@
       {
         "sku": "M129",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_72f054e9-7d48-425c-8385-5d82299badaa.webp?v=1680240341",
@@ -12944,13 +13029,13 @@
       {
         "sku": "U041-B",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_f336c702-5093-4634-91cd-f65bdc6934b6.jpg?v=1660288586",
@@ -13045,13 +13130,13 @@
       {
         "sku": "U040-B-V21",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_bc5fad0f-4666-4ece-b77b-00f635ec2ea4.webp?v=1733465749",
@@ -13095,13 +13180,13 @@
       {
         "sku": "U024-V2",
         "title": "Default Title",
-        "price": "4.95",
+        "price": "4.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 4.95,
+      "min": 4.21,
+      "max": 4.21,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_ab55fb72-aa04-4307-8f5f-1e422172979a.webp?v=1725533448",
@@ -13146,13 +13231,13 @@
       {
         "sku": "U024-C",
         "title": "Default Title",
-        "price": "12.95",
+        "price": "11.01",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.95,
-      "max": 12.95,
+      "min": 11.01,
+      "max": 11.01,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_d862f2fe-25c2-4bc1-be52-601d3cc3e706.jpg?v=1650009541",
@@ -13240,13 +13325,13 @@
       {
         "sku": "U200",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_85a7328c-631d-49f5-917c-cdce19a1b354.webp?v=1755767983",
@@ -13283,13 +13368,13 @@
       {
         "sku": "U200-1A",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_dab10657-af8f-4348-8988-ba56d4e8ae72.webp?v=1755768474",
@@ -13326,13 +13411,13 @@
       {
         "sku": "U175",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_38fedd21-efd9-48fb-ad86-2b0d0587e580.webp?v=1701411497",
@@ -13362,13 +13447,13 @@
       {
         "sku": "A176",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "16.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 16.96,
+      "max": 16.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/IO_Module_for_StamPLC_INA226AIDGSR_2.webp?v=1784258939",
@@ -13485,13 +13570,13 @@
       {
         "sku": "M119",
         "title": "Default Title",
-        "price": "42.90",
+        "price": "34.32",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 42.9,
-      "max": 42.9,
+      "min": 34.32,
+      "max": 34.32,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_37abcd1c-2709-42f7-bece-7a25a73a90bd.jpg?v=1640341972",
@@ -13583,13 +13668,13 @@
       {
         "sku": "U002",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_532d13f5-7f08-4ea4-a70f-b45acd2ee3a0.jpg?v=1597624081",
@@ -13631,13 +13716,13 @@
       {
         "sku": "U094",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_0643f41c-7725-4986-a4b1-2b7f7b0ae3ae.jpg?v=1600043394",
@@ -13726,13 +13811,13 @@
       {
         "sku": "U079",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "16.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 16.96,
+      "max": 16.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ca8f1acf-2345-4529-bc72-de668188d240.jpg?v=1598833656",
@@ -13909,13 +13994,13 @@
       {
         "sku": "U133-V11",
         "title": "Default Title",
-        "price": "15.95",
+        "price": "13.56",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 15.95,
-      "max": 15.95,
+      "min": 13.56,
+      "max": 13.56,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_bd1a56ab-cfd5-4dc2-9e35-ef6cf88c6a02.webp?v=1678356366",
@@ -14041,13 +14126,13 @@
       {
         "sku": "M136",
         "title": "Default Title",
-        "price": "12.95",
+        "price": "11.01",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.95,
-      "max": 12.95,
+      "min": 11.01,
+      "max": 11.01,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_7da6ab25-1af6-4769-aec1-fcbc67c910ab.webp?v=1698373229",
@@ -14131,13 +14216,13 @@
       {
         "sku": "K012-C-V12",
         "title": "Default Title",
-        "price": "48.50",
+        "price": "38.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 48.5,
-      "max": 48.5,
+      "min": 38.8,
+      "max": 38.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_bc80283e-167f-43c6-9760-d21bad4e23a8.jpg?v=1650010029",
@@ -14185,13 +14270,13 @@
       {
         "sku": "K012-B-V12",
         "title": "Default Title",
-        "price": "31.90",
+        "price": "25.52",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 31.9,
-      "max": 31.9,
+      "min": 25.52,
+      "max": 25.52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_df57a012-32a2-437c-9ede-b731b94b039d.jpg?v=1637309692",
@@ -14237,13 +14322,13 @@
       {
         "sku": "U065",
         "title": "Default Title",
-        "price": "3.75",
+        "price": "3.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.75,
-      "max": 3.75,
+      "min": 3,
+      "max": 3,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_b0c2ab5e-59e8-4d5d-9826-1a0c92b803c4.jpg?v=1598833636",
@@ -14285,13 +14370,13 @@
       {
         "sku": "U066",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_e0ebd3ce-6df7-4c03-8297-e8c7d41c42c0.jpg?v=1598833635",
@@ -14333,13 +14418,13 @@
       {
         "sku": "U120",
         "title": "Default Title",
-        "price": "17.50",
+        "price": "14.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 17.5,
-      "max": 17.5,
+      "min": 14,
+      "max": 14,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_15419e0b-e6c8-4b04-a43c-ec06113775c7.jpg?v=1625444769",
@@ -14469,13 +14554,13 @@
       {
         "sku": "U021",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_257a69cf-2ba4-4edd-9e8f-c16b6e5a54fc.jpg?v=1598833594",
@@ -14518,13 +14603,13 @@
       {
         "sku": "U145",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_cf9705a6-de95-4466-ae30-73b807b7d63b.jpg?v=1656056781",
@@ -14557,7 +14642,7 @@
         "sku": "U201",
         "title": "Default Title",
         "price": "14.50",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -14641,13 +14726,13 @@
       {
         "sku": "M149",
         "title": "Default Title",
-        "price": "22.00",
+        "price": "20.90",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 22,
-      "max": 22,
+      "min": 20.9,
+      "max": 20.9,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/M149_LoRa_Module_13.2_SX1262_1.webp?v=1789033724",
@@ -14820,13 +14905,13 @@
       {
         "sku": "U170-433",
         "title": "Default Title",
-        "price": "12.95",
+        "price": "11.01",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.95,
-      "max": 12.95,
+      "min": 11.01,
+      "max": 11.01,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_1ae3995f-b185-4ed1-b4f2-1859416877c2.webp?v=1720764998",
@@ -15106,13 +15191,13 @@
       {
         "sku": "U184-CN470",
         "title": "Default Title",
-        "price": "18.95",
+        "price": "16.11",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 18.95,
-      "max": 18.95,
+      "min": 16.11,
+      "max": 16.11,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_ffce8b91-a5e6-41d9-8deb-042916947f7f.webp?v=1734664360",
@@ -15146,13 +15231,13 @@
       {
         "sku": "U184-EU868",
         "title": "Default Title",
-        "price": "21.50",
+        "price": "17.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 21.5,
-      "max": 21.5,
+      "min": 17.2,
+      "max": 17.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_c70878e3-22b9-4a17-ae75-b22525cf0150.webp?v=1734664585",
@@ -15186,13 +15271,13 @@
       {
         "sku": "U184-US915",
         "title": "Default Title",
-        "price": "21.50",
+        "price": "17.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 21.5,
-      "max": 21.5,
+      "min": 17.2,
+      "max": 17.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_217870e7-17e9-4617-9ffe-08c69b1f1d76.webp?v=1734664671",
@@ -15319,13 +15404,13 @@
       {
         "sku": "A126",
         "title": "Default Title",
-        "price": "1.95",
+        "price": "1.86",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.95,
-      "max": 1.95,
+      "min": 1.86,
+      "max": 1.86,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4ec63074-bd84-4763-8aaa-630d433f7039.jpg?v=1660898637",
@@ -15651,13 +15736,13 @@
       {
         "sku": "K137-V11",
         "title": "Default Title",
-        "price": "37.90",
+        "price": "36.01",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 37.9,
-      "max": 37.9,
+      "min": 36.01,
+      "max": 36.01,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/K137-V11_M5Atom_Joystick_with_M5AtomS3R_V1.1_1.webp?v=1790219969",
@@ -15745,13 +15830,13 @@
       {
         "sku": "A014-C-V13",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/A014-C-V13_M5GO_Battery_Bottom2_for_Core2_only_V1.3_1.webp?v=1787884445",
@@ -15799,13 +15884,13 @@
       {
         "sku": "A014-D",
         "title": "Default Title",
-        "price": "8.95",
+        "price": "7.61",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.95,
-      "max": 8.95,
+      "min": 7.61,
+      "max": 7.61,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_debc9ca6-4258-4fe9-a1df-dea199f3de95.webp?v=1699597317",
@@ -15853,13 +15938,13 @@
       {
         "sku": "A014",
         "title": "Default Title",
-        "price": "11.95",
+        "price": "10.16",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 11.95,
-      "max": 11.95,
+      "min": 10.16,
+      "max": 10.16,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/M5GOBOTTOM1.jpg?v=1623630126",
@@ -15955,13 +16040,13 @@
       {
         "sku": "K006-V27",
         "title": "Default Title",
-        "price": "75.00",
+        "price": "68.25",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 75,
-      "max": 75,
+      "min": 68.25,
+      "max": 68.25,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_8c676cf0-6b5d-4290-9c44-51703ea6389b.webp?v=1686293000",
@@ -16399,13 +16484,13 @@
       {
         "sku": "K116",
         "title": "Default Title",
-        "price": "18.50",
+        "price": "14.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 18.5,
-      "max": 18.5,
+      "min": 14.8,
+      "max": 14.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_42eaf053-243b-41c8-b0c9-92238365e0ab.jpg?v=1636102190",
@@ -16437,13 +16522,13 @@
       {
         "sku": "M147",
         "title": "Default Title",
-        "price": "8.95",
+        "price": "7.61",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.95,
-      "max": 8.95,
+      "min": 7.61,
+      "max": 7.61,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2efada10-bc64-4319-a837-5c83704333c8.webp?v=1764899884",
@@ -16559,13 +16644,13 @@
       {
         "sku": "M144",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_4c7a6d25-c249-49f0-baee-2811e7af33cc.webp?v=1745487611",
@@ -16697,13 +16782,13 @@
       {
         "sku": "A068",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.36,
+      "max": 2.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_9516ec7e-d3bd-48bf-ac4e-f4830893bf7b.jpg?v=1669171304",
@@ -16859,13 +16944,13 @@
       {
         "sku": "K129-V11",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "16.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 16.96,
+      "max": 16.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/M5Stack_Capsule_Kit_v1.1_with_M5StampS3A_1.webp?v=1786526395",
@@ -16896,7 +16981,7 @@
         "sku": "K129",
         "title": "Default Title",
         "price": "21.90",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -16974,7 +17059,7 @@
         "sku": "K132",
         "title": "Default Title",
         "price": "23.90",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -17053,13 +17138,13 @@
       {
         "sku": "M146",
         "title": "Default Title",
-        "price": "10.95",
+        "price": "9.31",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.95,
-      "max": 10.95,
+      "min": 9.31,
+      "max": 9.31,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_dead3fb6-85d2-4bb3-b6e9-a38a5cda5ec0.webp?v=1762485321",
@@ -17093,13 +17178,13 @@
       {
         "sku": "A148-A",
         "title": "Default Title",
-        "price": "1.50",
+        "price": "1.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.5,
-      "max": 1.5,
+      "min": 1.2,
+      "max": 1.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_e31a2422-c87c-4506-98d8-f17a31946881.webp?v=1731638486",
@@ -17131,13 +17216,13 @@
       {
         "sku": "A148-B",
         "title": "Default Title",
-        "price": "1.50",
+        "price": "1.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.5,
-      "max": 1.5,
+      "min": 1.2,
+      "max": 1.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2096cebc-cac3-41c5-afb9-c62594b6874f.webp?v=1731639441",
@@ -17396,7 +17481,7 @@
         "sku": "K010-V11",
         "title": "Default Title",
         "price": "46.90",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -17446,13 +17531,13 @@
       {
         "sku": "K010-V13",
         "title": "Default Title",
-        "price": "42.90",
+        "price": "39.04",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 42.9,
-      "max": 42.9,
+      "min": 39.04,
+      "max": 39.04,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_3129c02c-c533-4fbd-99f7-e8ae7695b5a6.webp?v=1776398055",
@@ -17497,13 +17582,13 @@
       {
         "sku": "K010-AWS-V13",
         "title": "Default Title",
-        "price": "49.90",
+        "price": "45.41",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 49.9,
-      "max": 49.9,
+      "min": 45.41,
+      "max": 45.41,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_004aaa95-1c43-4000-85ff-984eb676cc4f.webp?v=1775185216",
@@ -17600,13 +17685,13 @@
       {
         "sku": "K128",
         "title": "Default Title",
-        "price": "59.90",
+        "price": "54.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 59.9,
-      "max": 59.9,
+      "min": 54.51,
+      "max": 54.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_c74b4a9e-bbee-416a-8c7c-c5cda0493ca7.webp?v=1682064333",
@@ -17639,13 +17724,13 @@
       {
         "sku": "K128-LITE",
         "title": "Default Title",
-        "price": "44.90",
+        "price": "40.86",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 44.9,
-      "max": 44.9,
+      "min": 40.86,
+      "max": 40.86,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_26a29136-73df-4a7d-bade-0db76370d60d.webp?v=1752802690",
@@ -17678,13 +17763,13 @@
       {
         "sku": "K128-SE",
         "title": "Default Title",
-        "price": "38.90",
+        "price": "35.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 38.9,
-      "max": 38.9,
+      "min": 35.4,
+      "max": 35.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_88c07c01-8c0b-449e-9d33-d9f31b3a3102.webp?v=1716532208",
@@ -17801,13 +17886,13 @@
       {
         "sku": "K130-V11",
         "title": "Default Title",
-        "price": "34.90",
+        "price": "31.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 34.9,
-      "max": 34.9,
+      "min": 31.76,
+      "max": 31.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_d1a35754-1f43-4409-949a-c67605213231.webp?v=1765359538",
@@ -17846,13 +17931,13 @@
       {
         "sku": "K134-V11",
         "title": "Default Title",
-        "price": "24.50",
+        "price": "22.30",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 24.5,
-      "max": 24.5,
+      "min": 22.3,
+      "max": 22.3,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_3a27efc4-667e-411f-a608-dcf2d5d8f3f3.webp?v=1769738162",
@@ -17933,13 +18018,13 @@
       {
         "sku": "K048",
         "title": "Default Title",
-        "price": "29.90",
+        "price": "27.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 29.9,
-      "max": 29.9,
+      "min": 27.21,
+      "max": 27.21,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2fddd111-c1b8-41e6-9f21-48eee4554956.webp?v=1683600811",
@@ -18014,8 +18099,7 @@
     "category": "accessory",
     "formFactor": "ACCESSORY",
     "subcategories": [
-      "for-stack",
-      "m5stack-new-arrival"
+      "for-stack"
     ],
     "tags": [
       "FACES"
@@ -18282,13 +18366,13 @@
       {
         "sku": "K007-V27",
         "title": "Default Title",
-        "price": "49.90",
+        "price": "45.41",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 49.9,
-      "max": 49.9,
+      "min": 45.41,
+      "max": 45.41,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_3a2c7924-e53e-4f9f-9f77-b9162e8ad742.webp?v=1701403712",
@@ -18458,13 +18542,13 @@
       {
         "sku": "A153",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.66",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.66,
+      "max": 5.66,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_9f4b104d-caea-4dfe-8e84-7755a771a095.webp?v=1744339614",
@@ -18714,13 +18798,13 @@
       {
         "sku": "M148",
         "title": "Default Title",
-        "price": "24.90",
+        "price": "19.92",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 24.9,
-      "max": 24.9,
+      "min": 19.92,
+      "max": 19.92,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/M5Stack_LoRaWAN_EU868_Module_STM32WLE5_1.webp?v=1786611270",
@@ -18800,13 +18884,13 @@
       {
         "sku": "A143",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_3275740b-d2b3-4b3b-b608-43cb16dc38c3.webp?v=1711094065",
@@ -18875,13 +18959,13 @@
       {
         "sku": "U199",
         "title": "Default Title",
-        "price": "5.50",
+        "price": "4.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.5,
-      "max": 5.5,
+      "min": 4.4,
+      "max": 4.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_074822d0-eeb5-40e8-91c6-908f8ad98430.webp?v=1756430512",
@@ -18963,13 +19047,13 @@
       {
         "sku": "C149",
         "title": "Default Title",
-        "price": "6.95",
+        "price": "6.26",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.95,
-      "max": 6.95,
+      "min": 6.26,
+      "max": 6.26,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_ca1ea9e6-d07b-48eb-8389-6ef3a8f2b8f0.webp?v=1766658394",
@@ -19204,13 +19288,13 @@
       {
         "sku": "U121-B-V11",
         "title": "Default Title",
-        "price": "32.50",
+        "price": "26.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 32.5,
-      "max": 32.5,
+      "min": 26,
+      "max": 26,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2d484ba4-7c04-4a2b-af88-309f8c5d95ad.webp?v=1717741253",
@@ -19245,19 +19329,19 @@
       {
         "sku": "K148",
         "title": "With NP-F550 Battery",
-        "price": "42.90",
+        "price": "39.04",
         "available": true
       },
       {
         "sku": "C148",
         "title": "Without NP-F550 Battery",
-        "price": "36.90",
+        "price": "33.58",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 36.9,
-      "max": 42.9,
+      "min": 33.58,
+      "max": 39.04,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_7ca65476-e98d-4b1a-8060-abad4eb7c772.webp?v=1761278061",
@@ -19291,13 +19375,13 @@
       {
         "sku": "A071",
         "title": "Default Title",
-        "price": "2.25",
+        "price": "1.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.25,
-      "max": 2.25,
+      "min": 1.8,
+      "max": 1.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_143c2dd0-7be3-4e31-8650-23c8abb7ebf4.jpg?v=1598833643",
@@ -19340,13 +19424,13 @@
       {
         "sku": "K124-B",
         "title": "Default Title",
-        "price": "65.00",
+        "price": "59.15",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 65,
-      "max": 65,
+      "min": 59.15,
+      "max": 59.15,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_03775c44-2f76-4b9c-af0b-ea8f91d3d52c.jpg?v=1660289186",
@@ -19381,13 +19465,13 @@
       {
         "sku": "K123",
         "title": "Default Title",
-        "price": "48.50",
+        "price": "44.14",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 48.5,
-      "max": 48.5,
+      "min": 44.14,
+      "max": 44.14,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_d9c9eed0-1f48-4366-8bab-4599511e2675.jpg?v=1659687071",
@@ -19639,13 +19723,13 @@
       {
         "sku": "K149",
         "title": "Default Title",
-        "price": "49.90",
+        "price": "45.41",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 49.9,
-      "max": 49.9,
+      "min": 45.41,
+      "max": 45.41,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6de4eb63-078a-4ce7-86b0-e0ce2a64da29.webp?v=1766657894",
@@ -19678,13 +19762,13 @@
       {
         "sku": "K034",
         "title": "Default Title",
-        "price": "49.90",
+        "price": "39.92",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 49.9,
-      "max": 49.9,
+      "min": 39.92,
+      "max": 39.92,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_bbdd4cac-df39-4e92-96f8-a9ae7dae3115.jpg?v=1655695443",
@@ -19859,13 +19943,13 @@
       {
         "sku": "U078-USB",
         "title": "Default Title",
-        "price": "65.00",
+        "price": "52.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 65,
-      "max": 65,
+      "min": 52,
+      "max": 52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_f20fb8cc-5a99-4b6b-b3e9-84b6a1a1dd54.jpg?v=1681980605",
@@ -19908,13 +19992,13 @@
       {
         "sku": "K136",
         "title": "Default Title",
-        "price": "29.90",
+        "price": "27.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 29.9,
-      "max": 29.9,
+      "min": 27.21,
+      "max": 27.21,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_5b8f1d7f-30f3-469c-b881-9e6436381080.webp?v=1717126688",
@@ -20191,13 +20275,13 @@
       {
         "sku": "S012",
         "title": "Default Title",
-        "price": "12.95",
+        "price": "12.31",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.95,
-      "max": 12.95,
+      "min": 12.31,
+      "max": 12.31,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_61017c9c-9461-44e3-acc5-4eb2d6000a0f.webp?v=1773370760",
@@ -20229,13 +20313,13 @@
       {
         "sku": "S003",
         "title": "Default Title",
-        "price": "38.50",
+        "price": "30.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 38.5,
-      "max": 38.5,
+      "min": 30.8,
+      "max": 30.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_9be76c65-7203-44dd-b27f-0777d3c9bbfd.jpg?v=1654167457",
@@ -20270,13 +20354,13 @@
       {
         "sku": "S013",
         "title": "Default Title",
-        "price": "12.95",
+        "price": "11.66",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.95,
-      "max": 12.95,
+      "min": 11.66,
+      "max": 11.66,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_da14dc7a-18f6-4b09-9223-35e930892824.webp?v=1774578414",
@@ -20395,13 +20479,13 @@
       {
         "sku": "S002",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.53",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.53,
+      "max": 5.53,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_b1438ef9-4171-44c5-9dc4-17e2c264f740.jpg?v=1653638263",
@@ -20438,13 +20522,13 @@
       {
         "sku": "K138-V11",
         "title": "Default Title",
-        "price": "49.95",
+        "price": "47.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 49.95,
-      "max": 49.95,
+      "min": 47.46,
+      "max": 47.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/M5Stamp_Fly_v1.1_with_M5StampS3A_4.webp?v=1786526958",
@@ -20516,13 +20600,13 @@
       {
         "sku": "S006",
         "title": "Default Title",
-        "price": "5.30",
+        "price": "4.24",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.3,
-      "max": 5.3,
+      "min": 4.24,
+      "max": 4.24,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_698211ef-1f8e-4d1f-ad61-2609f7c9c099.jpg?v=1667550640",
@@ -20557,25 +20641,25 @@
       {
         "sku": "S014",
         "title": "M5Stamp LoRa Module",
-        "price": "5.50",
+        "price": "5.23",
         "available": true
       },
       {
         "sku": "S014-I",
         "title": "M5Stamp LoRa Module with Antenna",
-        "price": "7.50",
+        "price": "7.13",
         "available": true
       },
       {
         "sku": "S014-IF",
         "title": "M5Stamp LoRa Module with Antenna and FPC",
-        "price": "7.95",
+        "price": "7.55",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.5,
-      "max": 7.95,
+      "min": 5.23,
+      "max": 7.55,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/S014_M5Stamp_LoRa_Module_SX1262_1.webp?v=1789034898",
@@ -20650,7 +20734,7 @@
         "sku": "K051-B",
         "title": "Default Title",
         "price": "15.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -20735,13 +20819,13 @@
       {
         "sku": "K141",
         "title": "Default Title",
-        "price": "42.90",
+        "price": "39.04",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 42.9,
-      "max": 42.9,
+      "min": 39.04,
+      "max": 39.04,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_f41490f6-1596-468a-9e62-43ff96050a76.webp?v=1742538792",
@@ -20778,13 +20862,13 @@
       {
         "sku": "S001",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_5cce66eb-062d-4151-9962-6647d07008ca.jpg?v=1653638250",
@@ -20864,13 +20948,13 @@
       {
         "sku": "S005",
         "title": "Default Title",
-        "price": "6.95",
+        "price": "5.91",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.95,
-      "max": 6.95,
+      "min": 5.91,
+      "max": 5.91,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_1c578490-7a8a-46b7-8e4c-dc34f055bfa2.jpg?v=1672997298",
@@ -20906,13 +20990,13 @@
       {
         "sku": "S017",
         "title": "Default Title",
-        "price": "23.50",
+        "price": "18.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 23.5,
-      "max": 23.5,
+      "min": 18.8,
+      "max": 18.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/S017_M5Stamp_UWB_Module_QM33120W_1.webp?v=1786617113",
@@ -20944,13 +21028,13 @@
       {
         "sku": "S017-F",
         "title": "Default Title",
-        "price": "24.50",
+        "price": "19.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 24.5,
-      "max": 24.5,
+      "min": 19.6,
+      "max": 19.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/S017-F_M5Stamp_UWB_Module_with_FPC_QM33120W_1.webp?v=1786676372",
@@ -20983,13 +21067,13 @@
       {
         "sku": "S016",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.85",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.85,
+      "max": 5.85,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/M5StampC5_Module3.webp?v=1783655876",
@@ -21022,13 +21106,13 @@
       {
         "sku": "S016-DIP",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "7.56",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 7.56,
+      "max": 7.56,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/M5StampC5_Module_with_2.54_Header_Pin2.webp?v=1783655754",
@@ -21061,13 +21145,13 @@
       {
         "sku": "S015-DIP",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "9.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 9.46,
+      "max": 9.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6c6635c0-d804-4206-a7c2-c56ab4a00295.webp?v=1773976894",
@@ -21102,13 +21186,13 @@
       {
         "sku": "S015",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "9.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 9.46,
+      "max": 9.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_cdeab26b-2a40-47c6-9e65-6ef5d60dec3d.webp?v=1773976469",
@@ -21142,13 +21226,13 @@
       {
         "sku": "A129",
         "title": "Default Title",
-        "price": "1.95",
+        "price": "1.66",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.95,
-      "max": 1.95,
+      "min": 1.66,
+      "max": 1.66,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_3387b511-62ae-4882-8326-d725173e7267.webp?v=1688091611",
@@ -21182,13 +21266,13 @@
       {
         "sku": "A144",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2ba4a54c-5a9d-44e2-a23f-c96222a243c5.webp?v=1715308513",
@@ -21392,13 +21476,13 @@
       {
         "sku": "K126",
         "title": "Default Title",
-        "price": "79.00",
+        "price": "71.89",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 79,
-      "max": 79,
+      "min": 71.89,
+      "max": 71.89,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_22c9ce70-d1c4-4401-99ff-a57e844a61a8.jpg?v=1671770187",
@@ -21474,13 +21558,13 @@
       {
         "sku": "U076-B",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_6a09ed36-a29a-44a6-9b8f-ace008252b9d.jpg?v=1648198176",
@@ -21669,13 +21753,13 @@
       {
         "sku": "U068-B",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_043373d4-07d4-4785-b9c6-065378eb4726.webp?v=1704886430",
@@ -21910,13 +21994,13 @@
       {
         "sku": "U053-D",
         "title": "Default Title",
-        "price": "10.95",
+        "price": "9.31",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.95,
-      "max": 10.95,
+      "min": 9.31,
+      "max": 9.31,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_f8a71b14-f7c3-4319-bc18-dc6aa8719d5b.jpg?v=1646389557",
@@ -22054,13 +22138,13 @@
       {
         "sku": "U134",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_558ca822-9b75-4cfb-8a84-f4a52b0ccd07.jpg?v=1638522874",
@@ -22134,13 +22218,13 @@
       {
         "sku": "U073",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_6e6c6a1e-2439-4831-a6d6-522ccba424e0.jpg?v=1597624145",
@@ -22183,7 +22267,7 @@
         "sku": "U157",
         "title": "Default Title",
         "price": "7.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -22224,13 +22308,13 @@
       {
         "sku": "U156",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "6.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 6.8,
+      "max": 6.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_91bb43dd-bb86-4989-9fab-6ba76f48940a.jpg?v=1672386353",
@@ -22266,13 +22350,13 @@
       {
         "sku": "U061",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "15.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 15.96,
+      "max": 15.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_947c4f1d-68d4-46f4-8574-a57468b4af9d.jpg?v=1662691720",
@@ -22655,13 +22739,13 @@
       {
         "sku": "U060",
         "title": "Default Title",
-        "price": "1.59",
+        "price": "1.28",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.59,
-      "max": 1.59,
+      "min": 1.28,
+      "max": 1.28,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ef0e8305-9394-4562-9241-bf76794a6908.webp?v=1681716357",
@@ -22745,13 +22829,13 @@
       {
         "sku": "U067",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_7d140eb3-fb27-4ceb-a03e-6244afd20327.webp?v=1678257311",
@@ -22793,13 +22877,13 @@
       {
         "sku": "U075",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_6db0d50d-4812-49c2-afc3-0cf9263efeec.jpg?v=1569654782",
@@ -22842,13 +22926,13 @@
       {
         "sku": "U055",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_53850af7-9969-41b1-acae-b2188e247ac3.jpg?v=1597624122",
@@ -22889,13 +22973,13 @@
       {
         "sku": "U062",
         "title": "Default Title",
-        "price": "65.00",
+        "price": "52.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 65,
-      "max": 65,
+      "min": 52,
+      "max": 52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_68daea8a-d63e-42c5-8ffb-7c6e8daa2e5b.jpg?v=1566377231",
@@ -22938,13 +23022,13 @@
       {
         "sku": "U072",
         "title": "Default Title",
-        "price": "7.25",
+        "price": "6.17",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.25,
-      "max": 7.25,
+      "min": 6.17,
+      "max": 6.17,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_bfdf7cee-7215-494d-bde2-7a84b41e1212.jpg?v=1597624144",
@@ -22986,13 +23070,13 @@
       {
         "sku": "U159",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_0b7c34f5-c308-4f6e-adff-042e96842cc2.webp?v=1676615919",
@@ -23073,13 +23157,13 @@
       {
         "sku": "U054",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_3f30c44b-d291-4186-b19b-051d3ac40f6e.jpg?v=1597624122",
@@ -23119,13 +23203,13 @@
       {
         "sku": "U055-B",
         "title": "Default Title",
-        "price": "4.95",
+        "price": "4.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 4.95,
+      "min": 4.21,
+      "max": 4.21,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_1984c17b-5714-4084-9393-52dc3021e583.webp?v=1677835459",
@@ -23344,13 +23428,13 @@
       {
         "sku": "U144",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_e727dc5e-5244-416f-bbdd-883c995e9270.jpg?v=1657272262",
@@ -23384,13 +23468,13 @@
       {
         "sku": "U096",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_0638bfe6-4d47-4ddd-9173-dbdc540e9e43.jpg?v=1600647921",
@@ -23434,13 +23518,13 @@
       {
         "sku": "U178",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "16.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 16.96,
+      "max": 16.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_9731286d-4422-419b-9aea-6957d9ed7fb8.webp?v=1706252278",
@@ -23474,13 +23558,13 @@
       {
         "sku": "U187",
         "title": "Default Title",
-        "price": "27.95",
+        "price": "25.16",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 27.95,
-      "max": 27.95,
+      "min": 25.16,
+      "max": 25.16,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_6d315d61-a685-4227-9be5-009a1d92815b.webp?v=1724986785",
@@ -23514,13 +23598,13 @@
       {
         "sku": "U023",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_27471ce3-288b-4f1e-bcce-8cde1f9be1b1.jpg?v=1676450863",
@@ -23613,13 +23697,13 @@
       {
         "sku": "U179",
         "title": "Default Title",
-        "price": "4.95",
+        "price": "4.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 4.95,
+      "min": 4.21,
+      "max": 4.21,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_3000d56d-c481-4521-82b0-895a12482346.webp?v=1706848197",
@@ -23655,13 +23739,13 @@
       {
         "sku": "U025",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.51,
+      "max": 2.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_e1d38e95-18a6-4fa4-a1bf-a10f866f06f1.jpg?v=1592785370",
@@ -23752,13 +23836,13 @@
       {
         "sku": "U063",
         "title": "Default Title",
-        "price": "4.95",
+        "price": "4.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 4.95,
+      "min": 4.21,
+      "max": 4.21,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_e64a8952-bd92-4fd2-9977-474351c16864.jpg?v=1598833631",
@@ -23898,13 +23982,13 @@
       {
         "sku": "U006",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_58d820c4-40f9-4b1a-b5ae-8532b3138f9f.jpg?v=1598833577",
@@ -23948,13 +24032,13 @@
       {
         "sku": "U166",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_9bb18140-7d35-4e5c-8c28-791b24eb5409.webp?v=1690423994",
@@ -23990,13 +24074,13 @@
       {
         "sku": "U022",
         "title": "Default Title",
-        "price": "1.95",
+        "price": "1.66",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.95,
-      "max": 1.95,
+      "min": 1.66,
+      "max": 1.66,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_c054eee9-193c-4b45-a653-3b31f70edc80.jpg?v=1592785361",
@@ -24038,13 +24122,13 @@
       {
         "sku": "U177",
         "title": "Default Title",
-        "price": "6.95",
+        "price": "5.91",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.95,
-      "max": 6.95,
+      "min": 5.91,
+      "max": 5.91,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_68a2ffaf-75df-486f-a7ef-754881cce4b1.webp?v=1703833759",
@@ -24081,13 +24165,13 @@
       {
         "sku": "U196",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_4014e524-cccf-447c-8593-07600b0e3c0a.webp?v=1748569593",
@@ -24205,13 +24289,13 @@
       {
         "sku": "U111-B",
         "title": "Default Title",
-        "price": "17.50",
+        "price": "14.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 17.5,
-      "max": 17.5,
+      "min": 14,
+      "max": 14,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_c07381a8-7dc8-4331-be1c-54907354f749.webp?v=1718335683",
@@ -24287,13 +24371,13 @@
       {
         "sku": "U150",
         "title": "Default Title",
-        "price": "21.90",
+        "price": "17.52",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 21.9,
-      "max": 21.9,
+      "min": 17.52,
+      "max": 17.52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_92bcc5ce-e545-494e-a398-ca04205e7e46.jpg?v=1665741413",
@@ -24329,13 +24413,13 @@
       {
         "sku": "U028",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "15.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 15.96,
+      "max": 15.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_9ae7e061-5588-4e04-bf08-c2b68a6a6327.jpg?v=1598833580",
@@ -24379,13 +24463,13 @@
       {
         "sku": "U163",
         "title": "Default Title",
-        "price": "12.50",
+        "price": "10.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.5,
-      "max": 12.5,
+      "min": 10,
+      "max": 10,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_0b96877e-faac-45aa-80f9-a6d29e0a3605.webp?v=1687344735",
@@ -24419,13 +24503,13 @@
       {
         "sku": "A045-B",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_2477343b-4559-485d-9082-90e2cdbe040e.jpg?v=1652434743",
@@ -24563,13 +24647,13 @@
       {
         "sku": "U064",
         "title": "Default Title",
-        "price": "1.75",
+        "price": "1.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.75,
-      "max": 1.75,
+      "min": 1.4,
+      "max": 1.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_97318d3e-42e7-4dfb-8e81-421a5659d613.jpg?v=1592785371",
@@ -24613,13 +24697,13 @@
       {
         "sku": "U216",
         "title": "Default Title",
-        "price": "7.00",
+        "price": "6.30",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7,
-      "max": 7,
+      "min": 6.3,
+      "max": 6.3,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_09b910d1-4d19-45c7-a7b0-dcfc66c2332c.webp?v=1776398385",
@@ -24781,13 +24865,13 @@
       {
         "sku": "U119",
         "title": "Default Title",
-        "price": "10.95",
+        "price": "9.31",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.95,
-      "max": 10.95,
+      "min": 9.31,
+      "max": 9.31,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4465b526-ed15-4465-a4ef-a51d18619dce.jpg?v=1622420625",
@@ -24871,13 +24955,13 @@
       {
         "sku": "A125",
         "title": "Default Title",
-        "price": "1.95",
+        "price": "1.66",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.95,
-      "max": 1.95,
+      "min": 1.66,
+      "max": 1.66,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ae1becf2-b700-4677-8890-f92abd36b893.jpg?v=1662106335",
@@ -25028,13 +25112,13 @@
       {
         "sku": "U132",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_9fed418d-31d4-4851-8bb7-93fb75b9d8c9.jpg?v=1636625882",
@@ -25117,13 +25201,13 @@
       {
         "sku": "U089",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_43e7feb6-36b3-4da9-88d3-ba06318e980f.jpg?v=1598833694",
@@ -25166,13 +25250,13 @@
       {
         "sku": "U004",
         "title": "Default Title",
-        "price": "5.50",
+        "price": "4.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.5,
-      "max": 5.5,
+      "min": 4.4,
+      "max": 4.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_d5b646cb-fed3-4644-a881-937971cd87c3.jpg?v=1676450541",
@@ -25215,13 +25299,13 @@
       {
         "sku": "A059",
         "title": "Default Title",
-        "price": "3.99",
+        "price": "3.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.99,
-      "max": 3.99,
+      "min": 3.4,
+      "max": 3.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/PLANE_I.jpg?v=1592180666",
@@ -25253,13 +25337,13 @@
       {
         "sku": "A052",
         "title": "Default Title",
-        "price": "3.99",
+        "price": "3.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.99,
-      "max": 3.99,
+      "min": 3.4,
+      "max": 3.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/PLANE_L.jpg?v=1592180666",
@@ -25299,13 +25383,13 @@
       {
         "sku": "A060",
         "title": "Default Title",
-        "price": "3.99",
+        "price": "3.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.99,
-      "max": 3.99,
+      "min": 3.4,
+      "max": 3.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/PLANE_T.jpg?v=1592180667",
@@ -25337,13 +25421,13 @@
       {
         "sku": "A124",
         "title": "Default Title",
-        "price": "1.50",
+        "price": "1.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.5,
-      "max": 1.5,
+      "min": 1.2,
+      "max": 1.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_9666b0fb-aaca-4170-87dd-68c20ab96dfa.jpg?v=1661505326",
@@ -25375,13 +25459,13 @@
       {
         "sku": "A036",
         "title": "Default Title",
-        "price": "4.99",
+        "price": "4.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.99,
-      "max": 4.99,
+      "min": 4,
+      "max": 4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1515_CORNER.jpg?v=1592180667",
@@ -25421,13 +25505,13 @@
       {
         "sku": "A119",
         "title": "Default Title",
-        "price": "1.50",
+        "price": "1.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.5,
-      "max": 1.5,
+      "min": 1.2,
+      "max": 1.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_e97adc3b-e1df-43a9-af51-84d2472d8736.jpg?v=1661505201",
@@ -25505,13 +25589,13 @@
       {
         "sku": "K011-B-V11",
         "title": "Default Title",
-        "price": "11.95",
+        "price": "10.16",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 11.95,
-      "max": 11.95,
+      "min": 10.16,
+      "max": 10.16,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_9526d29b-bdeb-4de8-83b9-07ab99d29b97.webp?v=1678356450",
@@ -25651,13 +25735,13 @@
       {
         "sku": "M134",
         "title": "Default Title",
-        "price": "31.90",
+        "price": "25.52",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 31.9,
-      "max": 31.9,
+      "min": 25.52,
+      "max": 25.52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_0f7bccb3-61a4-4899-bc26-9f57b0b195ec.webp?v=1686206169",
@@ -25691,13 +25775,13 @@
       {
         "sku": "K023-B",
         "title": "Default Title",
-        "price": "65.00",
+        "price": "52.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 65,
-      "max": 65,
+      "min": 52,
+      "max": 52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_9136d5cd-afb8-42e1-a4ef-dba7719a3902.jpg?v=1671182631",
@@ -25739,13 +25823,13 @@
       {
         "sku": "A165",
         "title": "Default Title",
-        "price": "18.50",
+        "price": "14.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 18.5,
-      "max": 18.5,
+      "min": 14.8,
+      "max": 14.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_679863e7-ae3f-478f-9fad-e10a35dd676f.webp?v=1768529802",
@@ -25817,13 +25901,13 @@
       {
         "sku": "M137",
         "title": "Default Title",
-        "price": "24.50",
+        "price": "19.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 24.5,
-      "max": 24.5,
+      "min": 19.6,
+      "max": 19.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_d6af3614-3864-4fdf-8158-9d566cfbf890.webp?v=1710487963",
@@ -25857,13 +25941,13 @@
       {
         "sku": "A141",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.51,
+      "max": 2.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_4c0062a1-661e-4343-ac6d-6485505d0ac3.webp?v=1700798496",
@@ -25895,13 +25979,13 @@
       {
         "sku": "M001",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/PROTO.jpg?v=1566377247",
@@ -25941,13 +26025,13 @@
       {
         "sku": "M032",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_e1bade85-3ba8-4bc2-a1e2-c9097565637e.jpg?v=1665718512",
@@ -26084,13 +26168,13 @@
       {
         "sku": "U193",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "7.13",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 7.13,
+      "max": 7.13,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_74ec1f04-5b8d-43c4-b574-dac59085fd7c.webp?v=1731638198",
@@ -26124,13 +26208,13 @@
       {
         "sku": "M139",
         "title": "Default Title",
-        "price": "18.95",
+        "price": "16.11",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 18.95,
-      "max": 18.95,
+      "min": 16.11,
+      "max": 16.11,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_f09ad220-3fe4-4e02-9b70-d14f76eff42e.webp?v=1719473904",
@@ -26165,19 +26249,19 @@
       {
         "sku": "A146",
         "title": "10cm (10pcs a pack)",
-        "price": "14.50",
+        "price": "29.90",
         "available": false
       },
       {
         "sku": "A146-B",
         "title": "50cm (2pcs a pack)",
-        "price": "4.95",
+        "price": "12.50",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 14.5,
+      "min": 12.5,
+      "max": 29.9,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_7135c0ec-758b-40bf-bde5-f627ffdc1f8c.webp?v=1773051360",
@@ -26211,13 +26295,13 @@
       {
         "sku": "M145",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "16.96",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 16.96,
+      "max": 16.96,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_7debd467-bb34-4157-833d-3bd4905375cd.webp?v=1754617695",
@@ -26252,13 +26336,13 @@
       {
         "sku": "U173",
         "title": "Default Title",
-        "price": "18.50",
-        "available": false
+        "price": "14.80",
+        "available": true
       }
     ],
     "priceRange": {
-      "min": 18.5,
-      "max": 18.5,
+      "min": 14.8,
+      "max": 14.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_ea7e7a97-4cda-48c7-bb04-f59cf3dc4d85.webp?v=1703833227",
@@ -26337,13 +26421,13 @@
       {
         "sku": "U155",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.51,
+      "max": 2.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_e07ec943-5c9e-482b-abe6-bc65637b0277.jpg?v=1669948375",
@@ -26377,13 +26461,13 @@
       {
         "sku": "U126",
         "title": "Default Title",
-        "price": "4.95",
+        "price": "4.21",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 4.95,
+      "min": 4.21,
+      "max": 4.21,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_effe80c2-6c97-4d55-a45e-e97821d74e2e.jpg?v=1627863925",
@@ -26419,13 +26503,13 @@
       {
         "sku": "U146",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "4.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 4.76,
+      "max": 4.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_7622faa2-8b22-431e-a190-2ba45d95fd2c.jpg?v=1658478782",
@@ -26499,13 +26583,13 @@
       {
         "sku": "U113",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_99637c80-e6f8-49f9-973b-4bc4a52181c6.jpg?v=1621212192",
@@ -26539,13 +26623,13 @@
       {
         "sku": "U114",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_5af1a0f2-19a1-47ac-89e6-e1abe73ddd59.jpg?v=1621212193",
@@ -26674,13 +26758,13 @@
       {
         "sku": "U031-B",
         "title": "Default Title",
-        "price": "4.95",
+        "price": "4.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 4.95,
+      "min": 4.46,
+      "max": 4.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_8846421a-292d-4ab8-abf9-567ba9e65f62.jpg?v=1635500588",
@@ -26724,13 +26808,13 @@
       {
         "sku": "U003",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_a3241947-e70c-4b39-af62-79203ad9f645.jpg?v=1669171440",
@@ -26860,13 +26944,13 @@
       {
         "sku": "U188-LITE",
         "title": "Default Title",
-        "price": "36.50",
+        "price": "34.68",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 36.5,
-      "max": 36.5,
+      "min": 34.68,
+      "max": 34.68,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_b8c89817-d8c1-4518-ac03-aa25486c51b5.webp?v=1729214640",
@@ -26903,13 +26987,13 @@
       {
         "sku": "U188",
         "title": "Default Title",
-        "price": "43.90",
+        "price": "39.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 43.9,
-      "max": 43.9,
+      "min": 39.51,
+      "max": 39.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_5fce7409-2da4-43b5-9d75-a219133e8adb.webp?v=1729215160",
@@ -26945,7 +27029,7 @@
         "sku": "K036-B",
         "title": "Default Title",
         "price": "65.00",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -27043,13 +27127,13 @@
       {
         "sku": "M130",
         "title": "Default Title",
-        "price": "22.90",
+        "price": "18.32",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 22.9,
-      "max": 22.9,
+      "min": 18.32,
+      "max": 18.32,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4e87b269-9551-486b-b271-90491b82590a.webp?v=1679631129",
@@ -27084,13 +27168,13 @@
       {
         "sku": "M131",
         "title": "Default Title",
-        "price": "22.90",
+        "price": "18.32",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 22.9,
-      "max": 22.9,
+      "min": 18.32,
+      "max": 18.32,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_92e97279-24dc-4b37-ba81-b8217661d0c8.webp?v=1679631235",
@@ -27125,13 +27209,13 @@
       {
         "sku": "U034",
         "title": "Default Title",
-        "price": "5.50",
+        "price": "4.40",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.5,
-      "max": 5.5,
+      "min": 4.4,
+      "max": 4.4,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_edb6b4e4-7086-42ce-a220-20e8bdec2f46.jpg?v=1676450942",
@@ -27175,13 +27259,13 @@
       {
         "sku": "A123",
         "title": "Default Title",
-        "price": "1.00",
+        "price": "0.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1,
-      "max": 1,
+      "min": 0.8,
+      "max": 0.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_141559fd-87b4-4991-9a17-8988d6cff9fd.jpg?v=1657272338",
@@ -27213,13 +27297,13 @@
       {
         "sku": "K121",
         "title": "Default Title",
-        "price": "13.95",
+        "price": "11.86",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 13.95,
-      "max": 13.95,
+      "min": 11.86,
+      "max": 11.86,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_bd1c4d32-7c8c-444b-b509-b920bb9be479.jpg?v=1645781398",
@@ -27298,13 +27382,13 @@
       {
         "sku": "U186",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_9a8b61a0-0638-49e0-9688-f6976b0cd579.webp?v=1723777887",
@@ -27340,13 +27424,13 @@
       {
         "sku": "A076-B",
         "title": "Default Title",
-        "price": "12.95",
+        "price": "11.01",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 12.95,
-      "max": 12.95,
+      "min": 11.01,
+      "max": 11.01,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/01_2.jpg?v=1598833674",
@@ -27391,13 +27475,13 @@
       {
         "sku": "A076-C",
         "title": "Default Title",
-        "price": "9.50",
+        "price": "7.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.5,
-      "max": 9.5,
+      "min": 7.6,
+      "max": 7.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/01_3dd68f41-96c8-4453-b19a-9c1bac83ee3a.jpg?v=1598833675",
@@ -27488,13 +27572,13 @@
       {
         "sku": "M014-B",
         "title": "Default Title",
-        "price": "17.50",
+        "price": "14.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 17.5,
-      "max": 17.5,
+      "min": 14,
+      "max": 14,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_20ee1bef-57de-444b-b7a1-a416dc62ae8c.jpg?v=1603067297",
@@ -27585,13 +27669,13 @@
       {
         "sku": "U137",
         "title": "Default Title",
-        "price": "48.50",
+        "price": "38.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 48.5,
-      "max": 48.5,
+      "min": 38.8,
+      "max": 38.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_890b85bd-03c4-4ff7-89eb-e6e6ced3bca1.jpg?v=1657873084",
@@ -27623,13 +27707,13 @@
       {
         "sku": "U128",
         "title": "Default Title",
-        "price": "36.90",
+        "price": "29.52",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 36.9,
-      "max": 36.9,
+      "min": 29.52,
+      "max": 29.52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4f58d0b1-6405-45dd-9153-ec08e32f45f7.jpg?v=1631492599",
@@ -27664,13 +27748,13 @@
       {
         "sku": "K140",
         "title": "Default Title",
-        "price": "19.95",
+        "price": "18.16",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.95,
-      "max": 19.95,
+      "min": 18.16,
+      "max": 18.16,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_9b1545fb-19c8-414d-9662-0bc94098f34a.webp?v=1755168851",
@@ -27702,13 +27786,13 @@
       {
         "sku": "U139",
         "title": "Default Title",
-        "price": "18.50",
+        "price": "14.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 18.5,
-      "max": 18.5,
+      "min": 14.8,
+      "max": 14.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_08a2c0d0-25c6-4bef-9723-054d67be04f7.jpg?v=1653041321",
@@ -27745,13 +27829,13 @@
       {
         "sku": "U140",
         "title": "Default Title",
-        "price": "18.50",
+        "price": "14.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 18.5,
-      "max": 18.5,
+      "min": 14.8,
+      "max": 14.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_00b00a3f-2d46-4884-a379-cbec98496510.webp?v=1681441108",
@@ -27788,37 +27872,37 @@
       {
         "sku": "A035",
         "title": "10cm-15LED",
-        "price": "4.95",
+        "price": "4.21",
         "available": true
       },
       {
         "sku": "A035-B",
         "title": "20cm-29LED",
-        "price": "8.50",
+        "price": "7.23",
         "available": true
       },
       {
         "sku": "A035-C",
         "title": "50cm-72LED",
-        "price": "15.50",
+        "price": "13.18",
         "available": true
       },
       {
         "sku": "A035-D",
         "title": "100cm-144LED",
-        "price": "29.90",
+        "price": "25.42",
         "available": true
       },
       {
         "sku": "A035-E",
         "title": "200cm-288LED",
-        "price": "59.00",
+        "price": "50.15",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.95,
-      "max": 59,
+      "min": 4.21,
+      "max": 50.15,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/RGBLED.jpg?v=1598833572",
@@ -27860,13 +27944,13 @@
       {
         "sku": "A037",
         "title": "Default Title",
-        "price": "1.99",
+        "price": "1.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 1.99,
-      "max": 1.99,
+      "min": 1.6,
+      "max": 1.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/NUT.jpg?v=1592180668",
@@ -27906,13 +27990,13 @@
       {
         "sku": "U122",
         "title": "Default Title",
-        "price": "6.50",
+        "price": "5.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_2d265f9e-a9cb-47fa-82e3-094dbaeb592b.jpg?v=1627259122",
@@ -28062,13 +28146,13 @@
       {
         "sku": "A172",
         "title": "Default Title",
-        "price": "7.00",
+        "price": "5.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7,
-      "max": 7,
+      "min": 5.6,
+      "max": 5.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_c668a89b-5829-46a6-9a7c-2a399669559b.webp?v=1774578321",
@@ -28259,13 +28343,13 @@
       {
         "sku": "U198",
         "title": "Default Title",
-        "price": "6.95",
+        "price": "5.91",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 6.95,
-      "max": 6.95,
+      "min": 5.91,
+      "max": 5.91,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_66bf6565-3354-4fe0-bd4a-db02f3e27a65.webp?v=1754012611",
@@ -28301,13 +28385,13 @@
       {
         "sku": "M039-V11",
         "title": "Default Title",
-        "price": "21.90",
+        "price": "17.52",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 21.9,
-      "max": 21.9,
+      "min": 17.52,
+      "max": 17.52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1.webp?v=1682577068",
@@ -28573,13 +28657,13 @@
       {
         "sku": "U016",
         "title": "Default Title",
-        "price": "65.00",
+        "price": "52.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 65,
-      "max": 65,
+      "min": 52,
+      "max": 52,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_09ce5e47-b036-48d3-94e0-63cf00f0ebf0.jpg?v=1676450682",
@@ -28623,13 +28707,13 @@
       {
         "sku": "U149",
         "title": "Default Title",
-        "price": "69.90",
+        "price": "55.92",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 69.9,
-      "max": 69.9,
+      "min": 55.92,
+      "max": 55.92,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_f8be6735-c07a-488a-acea-1a9133d55847.jpg?v=1663927878",
@@ -28665,13 +28749,13 @@
       {
         "sku": "U172",
         "title": "Default Title",
-        "price": "8.95",
+        "price": "7.61",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.95,
-      "max": 8.95,
+      "min": 7.61,
+      "max": 7.61,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_a93236f3-1832-4041-815e-822aa6f48e75.webp?v=1700798816",
@@ -28707,13 +28791,13 @@
       {
         "sku": "U189",
         "title": "Default Title",
-        "price": "9.95",
+        "price": "8.46",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 9.95,
-      "max": 9.95,
+      "min": 8.46,
+      "max": 8.46,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_30e81109-3b3c-45c0-933d-efaa0acee893.webp?v=1729827364",
@@ -28749,13 +28833,13 @@
       {
         "sku": "U185",
         "title": "Default Title",
-        "price": "6.50",
-        "available": false
+        "price": "5.20",
+        "available": true
       }
     ],
     "priceRange": {
-      "min": 6.5,
-      "max": 6.5,
+      "min": 5.2,
+      "max": 5.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_5cd89118-ab66-4bfb-bda2-2a0475f3d4cf.webp?v=1721975231",
@@ -28789,13 +28873,13 @@
       {
         "sku": "U010",
         "title": "Default Title",
-        "price": "8.50",
+        "price": "7.23",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 8.5,
-      "max": 8.5,
+      "min": 7.23,
+      "max": 7.23,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_7ec6bb24-6c9b-4ba4-9019-4fbd09f2daaa.jpg?v=1678257237",
@@ -28881,13 +28965,13 @@
       {
         "sku": "U130",
         "title": "Default Title",
-        "price": "7.95",
+        "price": "6.76",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.95,
-      "max": 7.95,
+      "min": 6.76,
+      "max": 6.76,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_ab8aea3c-df13-4b76-ac06-916abac230a4.jpg?v=1634290265",
@@ -28921,13 +29005,13 @@
       {
         "sku": "U088",
         "title": "Default Title",
-        "price": "10.95",
+        "price": "9.31",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 10.95,
-      "max": 10.95,
+      "min": 9.31,
+      "max": 9.31,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_396ff532-f0ac-4eee-b102-cbc9afdd97c9.jpg?v=1598833693",
@@ -28972,13 +29056,13 @@
       {
         "sku": "U107",
         "title": "Default Title",
-        "price": "79.00",
+        "price": "63.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 79,
-      "max": 79,
+      "min": 63.2,
+      "max": 63.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_04e53674-c98d-4331-bd55-2127089772dd.jpg?v=1616372816",
@@ -29023,13 +29107,13 @@
       {
         "sku": "U100",
         "title": "Default Title",
-        "price": "55.00",
+        "price": "44.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 55,
-      "max": 55,
+      "min": 44,
+      "max": 44,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_d384681d-be7d-4a97-9c72-b47f8ce36e2c.jpg?v=1608513605",
@@ -29071,13 +29155,13 @@
       {
         "sku": "U098-B2",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_95d86c15-fc47-45f9-a9e8-166bda46484f.jpg?v=1637309693",
@@ -29123,13 +29207,13 @@
       {
         "sku": "U098-B1",
         "title": "Default Title",
-        "price": "5.95",
+        "price": "5.06",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 5.95,
-      "max": 5.95,
+      "min": 5.06,
+      "max": 5.06,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_106d179c-9744-4d2f-9342-45efcb409a4e.jpg?v=1637309696",
@@ -29343,7 +29427,7 @@
         "sku": "U174-B",
         "title": "Default Title",
         "price": "17.50",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -29420,13 +29504,13 @@
       {
         "sku": "U212",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_2730e1c0-9b7e-47e1-b1d7-0f7021b2aef3.webp?v=1767925340",
@@ -29466,7 +29550,7 @@
         "sku": "U127",
         "title": "Default Title",
         "price": "12.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -29509,7 +29593,7 @@
         "sku": "U213",
         "title": "Default Title",
         "price": "21.50",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -29596,13 +29680,13 @@
       {
         "sku": "U078-V-M12",
         "title": "Default Title",
-        "price": "39.90",
+        "price": "31.92",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 39.9,
-      "max": 39.9,
+      "min": 31.92,
+      "max": 31.92,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_1dc5923c-3903-4165-b90e-e817c721ea18.webp?v=1689298217",
@@ -29646,13 +29730,13 @@
       {
         "sku": "U078-C",
         "title": "Default Title",
-        "price": "34.90",
+        "price": "27.92",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 34.9,
-      "max": 34.9,
+      "min": 27.92,
+      "max": 27.92,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4dc88aac-7887-4671-8a6c-129b9e8e4cfc.jpg?v=1613953636",
@@ -29694,13 +29778,13 @@
       {
         "sku": "U078-D",
         "title": "Default Title",
-        "price": "75.00",
+        "price": "60.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 75,
-      "max": 75,
+      "min": 60,
+      "max": 60,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_7f9f77bb-799d-44a9-8146-eb63237ab9da.jpg?v=1650624743",
@@ -29743,13 +29827,13 @@
       {
         "sku": "K024-B",
         "title": "Default Title",
-        "price": "155.00",
+        "price": "124.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 155,
-      "max": 155,
+      "min": 124,
+      "max": 124,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_71fa083f-4af6-426f-a855-41723c40bd95.jpg?v=1664249145",
@@ -29941,13 +30025,13 @@
       {
         "sku": "U151",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.51",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.51,
+      "max": 2.51,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4cffaf5f-ac0c-4514-8e99-ff67d805c506.jpg?v=1663319667",
@@ -29981,13 +30065,13 @@
       {
         "sku": "U059",
         "title": "Default Title",
-        "price": "2.95",
+        "price": "2.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 2.95,
-      "max": 2.95,
+      "min": 2.36,
+      "max": 2.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_5c33f041-6989-4030-b04a-d5cbdebb443d.webp?v=1681716308",
@@ -30032,13 +30116,13 @@
       {
         "sku": "U087",
         "title": "Default Title",
-        "price": "19.50",
+        "price": "15.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 19.5,
-      "max": 19.5,
+      "min": 15.6,
+      "max": 15.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_f984ea27-d5fd-4a7b-89f6-9d62de461d86.jpg?v=1600647920",
@@ -30085,13 +30169,13 @@
       {
         "sku": "A173",
         "title": "Default Title",
-        "price": "3.95",
+        "price": "3.36",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.95,
-      "max": 3.95,
+      "min": 3.36,
+      "max": 3.36,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_00c1e802-42f9-4c6f-8c5d-58809d086837.webp?v=1776925732",
@@ -30123,13 +30207,13 @@
       {
         "sku": "A128-B",
         "title": "Default Title",
-        "price": "7.50",
+        "price": "6.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 7.5,
-      "max": 7.5,
+      "min": 6,
+      "max": 6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_725f1bfa-2042-4c2f-aef2-ec695c68eecc.webp?v=1703228620",
@@ -30197,13 +30281,13 @@
       {
         "sku": "U101",
         "title": "Default Title",
-        "price": "11.50",
+        "price": "9.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 11.5,
-      "max": 11.5,
+      "min": 9.2,
+      "max": 9.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_4eff74b3-b214-403c-88d9-ef2ec0b38914.jpg?v=1610324627",
@@ -30247,13 +30331,13 @@
       {
         "sku": "U180",
         "title": "Default Title",
-        "price": "4.50",
+        "price": "3.60",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 4.5,
-      "max": 4.5,
+      "min": 3.6,
+      "max": 3.6,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_4da9fac9-979d-4995-bf73-241d2a4f59f2.webp?v=1706848460",
@@ -30289,13 +30373,13 @@
       {
         "sku": "U030",
         "title": "Default Title",
-        "price": "3.50",
+        "price": "2.80",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 3.5,
-      "max": 3.5,
+      "min": 2.8,
+      "max": 2.8,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_2dc861d4-fdd3-411f-a542-6c02dc93b038.jpg?v=1598833582",
@@ -30340,13 +30424,13 @@
       {
         "sku": "U110",
         "title": "Default Title",
-        "price": "21.50",
+        "price": "17.20",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 21.5,
-      "max": 21.5,
+      "min": 17.2,
+      "max": 17.2,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/products/1_86dc2a9c-66c9-4718-80f9-fd2767d6c447.jpg?v=1618791797",
