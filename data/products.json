@@ -2226,7 +2226,7 @@
         "sku": "AI-003-PRO",
         "title": "Default Title",
         "price": "399.00",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -5354,7 +5354,7 @@
         "sku": "K147-CAM",
         "title": "Default Title",
         "price": "24.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -7677,6 +7677,51 @@
     }
   },
   {
+    "handle": "cardputerzero-lcd-repair-kit",
+    "shopifyId": 9800519221505,
+    "title": "CardputerZero LCD Repair Kit",
+    "eol": false,
+    "sku": "A190",
+    "category": "kit",
+    "formFactor": "STANDALONE",
+    "subcategories": [
+      "accessories",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "ACCESSORIES-DISPLAY"
+    ],
+    "descriptionText": "CardputerZero LCD Repair Kit is a kit for repairing and replacing screens on CardputerZero series products. It includes a screen assembly (with front housing) and a matching disassembly tool for damaged-screen repairs, screen assembly replacement, and routine maintenance, helping restore the device's display and appearance.\n Features\n Screen assembly includes the front housing\n Available in gray and transparent black versions\n Includes\n CardputerZero LCD Repair Kit (A190)\n 1 x CardputerZero screen assembly (with front housing)\n 1 x Hex Key L-Shape 1.5mm\n CardputerZero TB LCD Repair Kit (A190-B)\n 1 x CardputerZero TB Kit screen assembly (with front housing)\n 1 x Hex Key L-Shape 1.5mm\n Applications\n Screen repair and replacement for CardputerZero series products\n Specifications\n Specification \n Parameter \n Display \n 1.9\" LCD \n Display Driver IC \n ST7789v3 \n Resolution \n 320 x 170 \n Learn and Documents\n → DOCUMENTS",
+    "variants": [
+      {
+        "sku": "A190",
+        "title": "CardputerZero LCD Repair Kit",
+        "price": "5.95",
+        "available": false
+      },
+      {
+        "sku": "A190-B",
+        "title": "Transparent Black LCD Repair Kit (KS Version)",
+        "price": "5.95",
+        "available": false
+      }
+    ],
+    "priceRange": {
+      "min": 5.95,
+      "max": 5.95,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_1.webp?v=1795752334",
+    "url": "https://shop.m5stack.com/products/cardputerzero-lcd-repair-kit",
+    "docs": null,
+    "connectivity": {
+      "grove": [],
+      "interfaces": [],
+      "i2cAddress": null,
+      "source": "unknown"
+    }
+  },
+  {
     "handle": "catch-unit",
     "shopifyId": 6564507648172,
     "title": "Catch Unit(SG92R)",
@@ -7936,6 +7981,49 @@
     }
   },
   {
+    "handle": "chain-dlight-ltr-308als-01",
+    "shopifyId": 9800236597505,
+    "title": "Chain DLight (LTR-308ALS-01)",
+    "eol": false,
+    "sku": "U236",
+    "category": "accessory",
+    "formFactor": "ACCESSORY",
+    "subcategories": [
+      "for-chain",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "FOR-CHAIN-SENSOR"
+    ],
+    "descriptionText": "Chain DLight is a digital ambient light sensing node in the M5Stack Chain series. It features an onboard LTR-308ALS-01 ambient light sensor and can read ambient illuminance values. It supports configuring sensor gain, resolution, measurement period, and illuminance thresholds, as well as illuminance threshold event triggering for automated control. The device integrates a programmable RGB LED for status indication and is suitable for applications such as ambient light monitoring, automatic lighting control, screen brightness adjustment, and smart homes.\n Chain DLight integrates an STM32G031G8U6 core MCU and uses a UART serial cascade communication protocol. Through two HY2.0-4P expansion interfaces, it can connect more Chain series devices to build richer light sensing and automation applications.\n Features\n M5Stack Chain series\n LTR-308ALS-01 digital ambient light sensor\n STM32G031G8U6 core MCU\n Illuminance output range: 0 ~ 2,516,580 lx\n Configurable sensor gain / resolution / measurement period / illuminance thresholds\n Supports reporting of low / high threshold trigger events\n Uses a UART serial cascade communication protocol\n 1x programmable RGB LED\n 2x HY2.0-4P expansion interfaces\n Includes\n 1 x Chain DLight\n 1 x Chain Bridge\n Applications\n Ambient light monitoring\n Automatic lighting control\n Screen brightness adjustment\n Smart homes\n Light state triggering\n Specifications\n Specification \n Parameter \n MCU \n STM32G031G8U6 \n Input Power \n DC 5V \n Light Sensor \n LTR-308A",
+    "variants": [
+      {
+        "sku": "U236",
+        "title": "Default Title",
+        "price": "8.50",
+        "available": true
+      }
+    ],
+    "priceRange": {
+      "min": 8.5,
+      "max": 8.5,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/U236_Chain_Dlight_LTR-308ALS-01_1.webp?v=1795748665",
+    "url": "https://shop.m5stack.com/products/chain-dlight-ltr-308als-01",
+    "docs": null,
+    "connectivity": {
+      "grove": [
+        "A"
+      ],
+      "interfaces": [
+        "UART"
+      ],
+      "i2cAddress": null,
+      "source": "extracted"
+    }
+  },
+  {
     "handle": "chain-dual-key-with-esp32-s3",
     "shopifyId": 8950824239361,
     "title": "Chain Dual Key with ESP32-S3",
@@ -8049,6 +8137,49 @@
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/U234_Chain_ENV_with_Temperature_Humidity_Air_Pressure_Sensor_1.webp?v=1795145255",
     "url": "https://shop.m5stack.com/products/chain-env-with-temperature-humidity-air-pressure-sensor-aht2-spa06-003",
+    "docs": null,
+    "connectivity": {
+      "grove": [
+        "A"
+      ],
+      "interfaces": [
+        "UART"
+      ],
+      "i2cAddress": null,
+      "source": "extracted"
+    }
+  },
+  {
+    "handle": "chain-imu-lsm6ds3tr-c",
+    "shopifyId": 9800213692673,
+    "title": "Chain IMU (LSM6DS3TR-C)",
+    "eol": false,
+    "sku": "U235",
+    "category": "accessory",
+    "formFactor": "ACCESSORY",
+    "subcategories": [
+      "for-chain",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "FOR-CHAIN-SENSOR"
+    ],
+    "descriptionText": "Chain IMU is a six-axis motion sensing node in the M5Stack Chain series. It features an onboard LSM6DS3TR-C six-axis IMU that can output three-axis acceleration and angular velocity data. It supports configurable acceleration and angular velocity ranges, as well as configurable change thresholds for reporting IMU motion events and enabling automated control. The device integrates a programmable RGB LED for status indication and is suitable for applications such as attitude detection, robot motion monitoring, gesture interaction, and vibration sensing.\n Chain IMU integrates an STM32G031G8U6 core MCU and uses a UART serial cascade communication protocol. Through two HY2.0-4P expansion interfaces, it can connect more Chain series devices to build richer motion sensing and control applications.\n Features\n M5Stack Chain series\n STM32G031G8U6 core MCU\n LSM6DS3TR-C six-axis IMU\n Three-axis accelerometer\n Three-axis gyroscope\n Sensor temperature output\n Configurable acceleration / gyroscope ranges\n Supports setting the measurement range, acceleration / angular velocity change thresholds, and high / low temperature thresholds, as well as event reporting\n Supports output data: raw acceleration values, raw angular velocity values, acceleration values (mg), angular velocity values (dps), and on-chip temperature values\n Uses a UART serial cascade communication protocol\n 1x programmable RGB LED\n 2x HY2.0-4P expansion interfaces\n Includes\n 1 x Chain IMU\n 1 x Chain Bridge\n Applications\n Atti",
+    "variants": [
+      {
+        "sku": "U235",
+        "title": "Default Title",
+        "price": "8.50",
+        "available": true
+      }
+    ],
+    "priceRange": {
+      "min": 8.5,
+      "max": 8.5,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/U235_ChainIMU_LSM6DS3TR-C_1.webp?v=1795748275",
+    "url": "https://shop.m5stack.com/products/chain-imu-lsm6ds3tr-c",
     "docs": null,
     "connectivity": {
       "grove": [
@@ -8908,13 +9039,13 @@
       {
         "sku": "M031-A",
         "title": "Default Title",
-        "price": "63.20",
+        "price": "105.00",
         "available": true
       }
     ],
     "priceRange": {
-      "min": 63.2,
-      "max": 63.2,
+      "min": 105,
+      "max": 105,
       "currency": "USD"
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_606de91f-f400-46b5-9c5d-380002fb3d2b.webp?v=1689322821",
@@ -10052,7 +10183,7 @@
         "sku": "M127",
         "title": "Default Title",
         "price": "23.90",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -10954,7 +11085,7 @@
         "sku": "U195",
         "title": "Default Title",
         "price": "5.20",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -11566,7 +11697,7 @@
         "sku": "U203",
         "title": "Default Title",
         "price": "11.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -12285,7 +12416,7 @@
         "sku": "M003-V21",
         "title": "Default Title",
         "price": "13.95",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -14642,7 +14773,7 @@
         "sku": "U201",
         "title": "Default Title",
         "price": "14.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -16645,7 +16776,7 @@
         "sku": "M144",
         "title": "Default Title",
         "price": "6.76",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -17099,7 +17230,7 @@
         "sku": "K132-V11",
         "title": "Default Title",
         "price": "29.90",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -18019,7 +18150,7 @@
         "sku": "K048",
         "title": "Default Title",
         "price": "27.21",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -18057,8 +18188,7 @@
     "category": "module",
     "formFactor": "MODULE",
     "subcategories": [
-      "for-stack",
-      "m5stack-new-arrival"
+      "for-stack"
     ],
     "tags": [
       "FACES"
@@ -18069,7 +18199,7 @@
         "sku": "A168",
         "title": "Default Title",
         "price": "22.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -18148,8 +18278,7 @@
     "category": "accessory",
     "formFactor": "ACCESSORY",
     "subcategories": [
-      "for-stack",
-      "m5stack-new-arrival"
+      "for-stack"
     ],
     "tags": [
       "FACES"
@@ -18198,8 +18327,7 @@
     "category": "accessory",
     "formFactor": "ACCESSORY",
     "subcategories": [
-      "for-stack",
-      "m5stack-new-arrival"
+      "for-stack"
     ],
     "tags": [
       "FACES"
@@ -18713,7 +18841,7 @@
         "sku": "K143",
         "title": "Default Title",
         "price": "99.90",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -19674,7 +19802,7 @@
         "sku": "K145",
         "title": "With NP-F550 Battery",
         "price": "60.00",
-        "available": true
+        "available": false
       },
       {
         "sku": "C145",
@@ -19896,7 +20024,7 @@
         "sku": "U078-M12",
         "title": "Default Title",
         "price": "95.00",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -20391,7 +20519,7 @@
         "sku": "S007",
         "title": "Default Title",
         "price": "7.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -20906,7 +21034,7 @@
         "sku": "S021",
         "title": "Default Title",
         "price": "6.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -24602,7 +24730,7 @@
         "sku": "K017-C",
         "title": "Default Title",
         "price": "450.00",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -27029,7 +27157,7 @@
         "sku": "K036-B",
         "title": "Default Title",
         "price": "65.00",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -28227,7 +28355,7 @@
         "sku": "A182",
         "title": "Default Title",
         "price": "5.50",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -29051,7 +29179,7 @@
     "tags": [
       "UNIT-SENSOR"
     ],
-    "descriptionText": "Unit RFID-UHF is an ultra-high frequency (UHF) embedded wireless RF read/write module. It adopts the JRD-4035 module solution with a built-in ceramic antenna, completely eliminating the technical uncertainty caused by the need for an additional antenna in ordinary UHF modules. The optimized RF design achieves low power consumption and high performance, reaching an effective range of over 1.5M with just 100mW transmission power. Using a serial communication interface along with a built-in package of AT command sets, it achieves plug-and-play functionality, providing a good development and usage experience. It is suitable for scenarios such as warehouse logistics management and smart retail, meeting the needs of monitoring and reading multiple product tags.\n Features\n Detection range: up to 2M\n Operating frequency range: 840 ~ 960 MHz\n Air interface protocol:\n EPCglobal UHF Class 1 Gen 2\n ISO/IEC 18000-6C\n UART communication interface (baud rate: 115200bps)\n Buffer capacity up to 200 tags\n Sensitive and stable tag recognition\n Includes\n 1 x Unit RFID-UHF\n 1 x HY2.0-4P Grove Cable (20cm)\n 1 x RFID Tag (840 ~ 960 MHz)\n Applications\n Warehouse logistics pallet management\n Vehicle management\n Smart retail\n Specifications\n Specification \n Parameter \n Air Interface Protocol \n EPCglobal UHF Class 1 Gen 2\nISO/IEC 18000-6C \n Supported Regions \n United States, Canada and other regions following FCC\nEurope and other regions following ETSI EN 302 208\nMainland China, Taiwan, Japan, Korea, M",
+    "descriptionText": "Unit RFID-UHF is an ultra-high frequency (UHF) embedded wireless RF read/write module. It adopts the JRD-4035 module solution with a built-in ceramic antenna, completely eliminating the technical uncertainty caused by the need for an additional antenna in ordinary UHF modules. The optimized RF design achieves low power consumption and high performance, reaching an effective range of over 1.5M with just 100mW transmission power. Using a serial communication interface along with a built-in package of AT command sets, it achieves plug-and-play functionality, providing a good development and usage experience. It is suitable for scenarios such as warehouse logistics management and smart retail, meeting the needs of monitoring and reading multiple product tags.\n Features\n Detection range: up to 1M\n Operating frequency range: 840 ~ 960 MHz\n Air interface protocol:\n EPCglobal UHF Class 1 Gen 2\n ISO/IEC 18000-6C\n UART communication interface (baud rate: 115200bps)\n Buffer capacity up to 200 tags\n Sensitive and stable tag recognition\n Includes\n 1 x Unit RFID-UHF\n 1 x HY2.0-4P Grove Cable (20cm)\n 1 x RFID Tag (840 ~ 960 MHz)\n Applications\n Warehouse logistics pallet management\n Vehicle management\n Smart retail\n Specifications\n Specification \n Parameter \n Air Interface Protocol \n EPCglobal UHF Class 1 Gen 2\nISO/IEC 18000-6C \n Supported Regions \n United States, Canada and other regions following FCC\nEurope and other regions following ETSI EN 302 208\nMainland China, Taiwan, Japan, Korea, M",
     "variants": [
       {
         "sku": "U107",
@@ -29427,7 +29555,7 @@
         "sku": "U174-B",
         "title": "Default Title",
         "price": "17.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -29550,7 +29678,7 @@
         "sku": "U127",
         "title": "Default Title",
         "price": "12.95",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {

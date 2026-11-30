@@ -20,29 +20,9 @@
     ]
   },
   {
-    "category": "module",
-    "label": "Modules (M-Bus stackable, for Core family)",
-    "total": 119,
-    "eolCount": 50,
-    "subcategories": [
-      {
-        "handle": "for-stack",
-        "count": 62
-      },
-      {
-        "handle": "accessories",
-        "count": 4
-      },
-      {
-        "handle": "m5stack-new-arrival",
-        "count": 2
-      }
-    ]
-  },
-  {
     "category": "accessory",
     "label": "Accessories (cables, mounts, power ...)",
-    "total": 118,
+    "total": 120,
     "eolCount": 38,
     "subcategories": [
       {
@@ -51,7 +31,7 @@
       },
       {
         "handle": "for-chain",
-        "count": 17
+        "count": 19
       },
       {
         "handle": "for-stack",
@@ -68,21 +48,41 @@
     ]
   },
   {
+    "category": "module",
+    "label": "Modules (M-Bus stackable, for Core family)",
+    "total": 119,
+    "eolCount": 50,
+    "subcategories": [
+      {
+        "handle": "for-stack",
+        "count": 62
+      },
+      {
+        "handle": "accessories",
+        "count": 4
+      },
+      {
+        "handle": "m5stack-new-arrival",
+        "count": 1
+      }
+    ]
+  },
+  {
     "category": "kit",
     "label": "Kits",
-    "total": 90,
+    "total": 91,
     "eolCount": 65,
     "subcategories": [
       {
         "handle": "accessories",
-        "count": 14
-      },
-      {
-        "handle": "ai-hardware",
-        "count": 2
+        "count": 15
       },
       {
         "handle": "m5stack-new-arrival",
+        "count": 3
+      },
+      {
+        "handle": "ai-hardware",
         "count": 2
       },
       {
