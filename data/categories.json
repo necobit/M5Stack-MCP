@@ -3,11 +3,11 @@
     "category": "unit",
     "label": "Units (Grove-connected sensors & actuators)",
     "total": 204,
-    "eolCount": 31,
+    "eolCount": 32,
     "subcategories": [
       {
         "handle": "unit",
-        "count": 170
+        "count": 174
       },
       {
         "handle": "m5stack-new-arrival",
@@ -20,10 +20,26 @@
     ]
   },
   {
+    "category": "module",
+    "label": "Modules (M-Bus stackable, for Core family)",
+    "total": 118,
+    "eolCount": 51,
+    "subcategories": [
+      {
+        "handle": "for-stack",
+        "count": 67
+      },
+      {
+        "handle": "accessories",
+        "count": 4
+      }
+    ]
+  },
+  {
     "category": "accessory",
     "label": "Accessories (cables, mounts, power ...)",
-    "total": 120,
-    "eolCount": 38,
+    "total": 118,
+    "eolCount": 37,
     "subcategories": [
       {
         "handle": "accessories",
@@ -48,34 +64,14 @@
     ]
   },
   {
-    "category": "module",
-    "label": "Modules (M-Bus stackable, for Core family)",
-    "total": 119,
-    "eolCount": 50,
-    "subcategories": [
-      {
-        "handle": "for-stack",
-        "count": 62
-      },
-      {
-        "handle": "accessories",
-        "count": 4
-      },
-      {
-        "handle": "m5stack-new-arrival",
-        "count": 1
-      }
-    ]
-  },
-  {
     "category": "kit",
     "label": "Kits",
-    "total": 91,
-    "eolCount": 65,
+    "total": 85,
+    "eolCount": 60,
     "subcategories": [
       {
         "handle": "accessories",
-        "count": 15
+        "count": 16
       },
       {
         "handle": "m5stack-new-arrival",
@@ -94,28 +90,28 @@
   {
     "category": "controller",
     "label": "Controllers (Core / Stick / Atom / Stamp ...)",
-    "total": 74,
-    "eolCount": 3,
+    "total": 80,
+    "eolCount": 12,
     "subcategories": [
       {
         "handle": "controllers",
-        "count": 71
+        "count": 77
       },
       {
         "handle": "m5stack-new-arrival",
-        "count": 5
+        "count": 6
       }
     ]
   },
   {
     "category": "atomic-base",
     "label": "Atomic Bases (for ATOM family)",
-    "total": 39,
-    "eolCount": 4,
+    "total": 43,
+    "eolCount": 8,
     "subcategories": [
       {
         "handle": "for-atom",
-        "count": 33
+        "count": 37
       },
       {
         "handle": "accessories",
@@ -135,7 +131,7 @@
     "subcategories": [
       {
         "handle": "for-stick",
-        "count": 23
+        "count": 25
       }
     ]
   },
