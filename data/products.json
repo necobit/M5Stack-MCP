@@ -1935,7 +1935,7 @@
     "handle": "adc-unit",
     "shopifyId": 1760140361818,
     "title": "ADC I2C Unit (ADS1100)",
-    "eol": true,
+    "eol": false,
     "sku": "U013",
     "category": "unit",
     "formFactor": "UNIT",
@@ -2349,7 +2349,7 @@
         "sku": "K131-V11",
         "title": "Default Title",
         "price": "89.90",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -2373,7 +2373,7 @@
     "handle": "air-quality-kit-w-m5stamps3-sen55-scd40",
     "shopifyId": 8147836928257,
     "title": "Air Quality Kit w/ M5StampS3 (SEN55, SCD40)",
-    "eol": true,
+    "eol": false,
     "sku": "K131",
     "category": "controller",
     "formFactor": "STAMP_HOST",
@@ -2694,21 +2694,19 @@
     "title": "ATOM CANBus Kit (CA-IS3050G)",
     "eol": true,
     "sku": "K057",
-    "category": "atomic-base",
-    "formFactor": "ATOMIC_BASE",
-    "subcategories": [
-      "for-atom"
-    ],
+    "category": "kit",
+    "formFactor": "STANDALONE",
+    "subcategories": [],
     "tags": [
-      "ATOM-KIT"
+      "EOL"
     ],
-    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . \nThe quantities currently available are the last remaining stock and will not be replenished once sold out.\n Description\n Atom CAN is a CAN bus communication unit that uses the CA-IS3050G transceiver solution (the built-in DC-DC isolation power chip can effectively isolate interference and prevent damage to sensitive circuits). The communication bus can support up to 110 nodes, with a signal transmission rate of up to 1Mbps and multiple electrical line protection functions. It is very suitable for applications such as vehicle transportation and security systems.\n Features\n Compatible with Atom-Matrix/Atom-Lite\n CAN bus multi-point communication\n Built-in isolated DC-DC\n Signal rate up to 1Mbps\n Common-mode voltage range from –12V to 12V\n Protection features:\n Signal isolation\n Current limiting\n Overvoltage protection\n Thermal shutdown\n Ground loss protection (-40V to 40V)\n Includes\n 1 x Atom-Lite\n 1 x Atomic CAN Base\n 1 x HT3.96-4P terminal\n Applications\n CAN bus communication\n Vehicle equipment control\n Industrial field control\n Specifications\n Specification \n Parameter \n External port \n HT3.96-4P \n CAN transceiver model \n CA-IS3050G \n Maximum speed \n 1Mbps \n Supported nodes \n 110 \n Low loop delay \n 150ns \n Common-mode voltage \n -12V ~ 12V \n Protection features \n Current limiting, overvoltage, active timeout, thermal shutdown \n Operating temperature \n 0 ~ 40°C \n Housing material \n Plastic (PC) \n Product Size \n 24 x 4",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . \n Please order:\n ATOMIC CANBus Base (CA-IS3050G)\n Description\n Atom CAN is a CAN bus communication unit that uses the CA-IS3050G transceiver solution (the built-in DC-DC isolation power chip can effectively isolate interference and prevent damage to sensitive circuits). The communication bus can support up to 110 nodes, with a signal transmission rate of up to 1Mbps and multiple electrical line protection functions. It is very suitable for applications such as vehicle transportation and security systems.\n Features\n Compatible with Atom-Matrix/Atom-Lite\n CAN bus multi-point communication\n Built-in isolated DC-DC\n Signal rate up to 1Mbps\n Common-mode voltage range from –12V to 12V\n Protection features:\n Signal isolation\n Current limiting\n Overvoltage protection\n Thermal shutdown\n Ground loss protection (-40V to 40V)\n Includes\n 1 x Atom-Lite\n 1 x Atomic CAN Base\n 1 x HT3.96-4P terminal\n Applications\n CAN bus communication\n Vehicle equipment control\n Industrial field control\n Specifications\n Specification \n Parameter \n External port \n HT3.96-4P \n CAN transceiver model \n CA-IS3050G \n Maximum speed \n 1Mbps \n Supported nodes \n 110 \n Low loop delay \n 150ns \n Common-mode voltage \n -12V ~ 12V \n Protection features \n Current limiting, overvoltage, active timeout, thermal shutdown \n Operating temperature \n 0 ~ 40°C \n Housing material \n Plastic (PC) \n Product Size \n 24 x 48 x 18mm \n Product weight \n 14.0g \n Package Size \n 54 x 54 ",
     "variants": [
       {
         "sku": "K057",
         "title": "Default Title",
         "price": "22.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -3089,7 +3087,7 @@
     "handle": "atom-h-bridge-driver-kit-drv8876",
     "shopifyId": 6156832604332,
     "title": "ATOM H-Bridge Driver Kit (DRV8876)",
-    "eol": true,
+    "eol": false,
     "sku": "K050",
     "category": "atomic-base",
     "formFactor": "ATOMIC_BASE",
@@ -3298,22 +3296,19 @@
     "title": "M5Atom Joystick with M5AtomS3",
     "eol": true,
     "sku": "K137",
-    "category": "atomic-base",
-    "formFactor": "ATOMIC_BASE",
-    "subcategories": [
-      "for-atom"
-    ],
+    "category": "accessory",
+    "formFactor": "ACCESSORY",
+    "subcategories": [],
     "tags": [
-      "ATOM-KIT",
-      "ESP32-S3"
+      "EOL"
     ],
-    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . The quantities currently available are the last remaining stock and will not be replenished once sold out.\n To use with M5Stamp Fly: https://shop.m5stack.com/products/m5stamp-fly-with-m5stamps3 \n Description\n Atom JoyStick is a versatile programmable dual joystick remote controller, using AtomS3 as the main controller, with STM32 for co-processing functions on the board. It features 2 Hall sensor 5-direction joysticks and 2 function buttons, with built-in RGB LEDs for human-machine interaction and status reminders. It also includes two high-voltage power battery charging circuits. The product comes pre-loaded with the Stamp Fly remote firmware, communicating with Stamp Fly via the ESP-NOW protocol, and the firmware source code is open-source. This product is suitable for drone control, robot control, smart car projects, and various DIY projects.\n Usage Reminder\n For first-time use of Atom JoyStick, you need to flash the flight firmware according to the following tutorial to pair with StampFly for flight.\n Charging Reminder\n When charging via the data cable, the corresponding battery has a power indicator light. Red indicates the battery is charging and not fully charged; Green indicates the battery is fully charged, reaching 4.35V.\n Battery Maintenance\n 1. Do not discharge the battery below 3V per cell under load.\n2. Do not store fully charged batteries for more than 3 days. For long-term storage, keep the voltage bet",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . \n Please order the new version:\n M5Atom Joystick with M5AtomS3R V1.1\n To use with M5Stamp Fly: https://shop.m5stack.com/products/m5stamp-fly-with-m5stamps3 \n Description\n Atom JoyStick is a versatile programmable dual joystick remote controller, using AtomS3 as the main controller, with STM32 for co-processing functions on the board. It features 2 Hall sensor 5-direction joysticks and 2 function buttons, with built-in RGB LEDs for human-machine interaction and status reminders. It also includes two high-voltage power battery charging circuits. The product comes pre-loaded with the Stamp Fly remote firmware, communicating with Stamp Fly via the ESP-NOW protocol, and the firmware source code is open-source. This product is suitable for drone control, robot control, smart car projects, and various DIY projects.\n Usage Reminder\n For first-time use of Atom JoyStick, you need to flash the flight firmware according to the following tutorial to pair with StampFly for flight.\n Charging Reminder\n When charging via the data cable, the corresponding battery has a power indicator light. Red indicates the battery is charging and not fully charged; Green indicates the battery is fully charged, reaching 4.35V.\n Battery Maintenance\n 1. Do not discharge the battery below 3V per cell under load.\n2. Do not store fully charged batteries for more than 3 days. For long-term storage, keep the voltage between 3.8V and 3.9V.\n Features\n STM32F0",
     "variants": [
       {
         "sku": "K137",
         "title": "Default Title",
         "price": "29.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -4557,7 +4552,7 @@
         "sku": "A134",
         "title": "Default Title",
         "price": "29.90",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -4659,7 +4654,7 @@
     "handle": "atomic-motion-base-stm32f030",
     "shopifyId": 8163860644097,
     "title": "ATOMIC Motion Base (STM32F030)",
-    "eol": true,
+    "eol": false,
     "sku": "A090",
     "category": "atomic-base",
     "formFactor": "ATOMIC_BASE",
@@ -5318,7 +5313,7 @@
     "tags": [
       "EOL"
     ],
-    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) .\n Description\n AtomS3R-AI Chatbot is an AI voice development kit consisting of two core parts: a controller and a voice base. The controller adopts AtomS3R, which is powered by the ESP32-S3 chip and provides a generous 8MB Flash + 8MB PSRAM memory combo. It also integrates a 9-axis IMU (BMI270 + BMM150), an IR transmitter, and other rich peripherals. The voice base is the Atomic Voice Base , built on the ES8311 audio codec, delivering high-fidelity audio decoding together with microphone and speaker driving capability.\n The kit supports multiple voice assistants such as XiaoZhi Voice Assistant, OpenAI Voice Assistant, and Volcano Engine Voice Assistant, enabling real-time voice interaction, custom wake-words, and low-latency recognition.\n Features\n Supports XiaoZhi Voice, OpenAI Voice Assistant, etc.\n AI speech recognition\n Cloud-edge collaboration & model management\n Integrated ESP32-S3 main controller\n 9-axis sensor system\n Edge AI inference\n 8MB Flash and 8MB PSRAM\n IR transmitter control capability\n Expandable pins and interfaces\n Full-duplex I2S audio\n 24-bit audio codec\n MEMS digital microphone\n Class-D amplifier (8 Ω @ 1 W speaker)\n Development Platform\n ESP-IDF\n PlatformIO\n Arduino\n UiFlow2\n Includes\n 1 x AtomS3R\n 1 x Atomic Voice Base \n Applications\n Specifications\n Specification \n Parameter \n SoC \n ESP32-S3-PICO-1-N8R8@Dual-core Xtensa LX7, 240MHz \n USB \n USB OTG, USB Serial/JTAG \n Flash \n 8MB \n PSRAM \n 8MB \n",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . \n Please order the new version:\n AtomS3R AI Chatbot Kit (8MB PSRAM) v1B\n Description\n AtomS3R-AI Chatbot is an AI voice development kit consisting of two core parts: a controller and a voice base. The controller adopts AtomS3R, which is powered by the ESP32-S3 chip and provides a generous 8MB Flash + 8MB PSRAM memory combo. It also integrates a 9-axis IMU (BMI270 + BMM150), an IR transmitter, and other rich peripherals. The voice base is the Atomic Voice Base , built on the ES8311 audio codec, delivering high-fidelity audio decoding together with microphone and speaker driving capability.\n The kit supports multiple voice assistants such as XiaoZhi Voice Assistant, OpenAI Voice Assistant, and Volcano Engine Voice Assistant, enabling real-time voice interaction, custom wake-words, and low-latency recognition.\n Features\n Supports XiaoZhi Voice, OpenAI Voice Assistant, etc.\n AI speech recognition\n Cloud-edge collaboration & model management\n Integrated ESP32-S3 main controller\n 9-axis sensor system\n Edge AI inference\n 8MB Flash and 8MB PSRAM\n IR transmitter control capability\n Expandable pins and interfaces\n Full-duplex I2S audio\n 24-bit audio codec\n MEMS digital microphone\n Class-D amplifier (8 Ω @ 1 W speaker)\n Development Platform\n ESP-IDF\n PlatformIO\n Arduino\n UiFlow2\n Includes\n 1 x AtomS3R\n 1 x Atomic Voice Base \n Applications\n Specifications\n Specification \n Parameter \n SoC \n ESP32-S3-PICO-1-N8R8@Dual-core Xtensa LX",
     "variants": [
       {
         "sku": "K147",
@@ -5334,6 +5329,46 @@
     },
     "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/AtomS3R_AI_Chatbot_Kit_8MB_PSRAM_9.webp?v=1786609615",
     "url": "https://shop.m5stack.com/products/atoms3r-ai-chatbot-kit-8mb-psram",
+    "docs": null,
+    "connectivity": {
+      "grove": [],
+      "interfaces": [],
+      "i2cAddress": null,
+      "source": "unknown"
+    }
+  },
+  {
+    "handle": "atoms3r-ai-chatbot-kit-8mb-psram-v1b",
+    "shopifyId": 9859686596865,
+    "title": "AtomS3R AI Chatbot Kit (8MB PSRAM) v1B",
+    "eol": false,
+    "sku": "K147-V1B",
+    "category": "controller",
+    "formFactor": "ATOM_HOST",
+    "subcategories": [
+      "controllers",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "ATOM",
+      "ESP32-S3"
+    ],
+    "descriptionText": "AtomS3R AI Chatbot is an AI voice development kit consisting of two core parts: a controller and a voice base. The controller adopts AtomS3R, which is powered by the ESP32-S3 chip and provides 8MB Flash + 8MB PSRAM. It also integrates a 6-axis IMU (BMI270), an IR transmitter, and other peripherals. The voice base adopts the Atomic Voice Base, built on the ES8311 audio codec, delivering high-fidelity audio decoding together with microphone and speaker driving capability. The kit supports multiple voice assistants such as XiaoZhi Voice Assistant, OpenAI Voice Assistant, and Volcano Engine Voice Assistant, enabling real-time voice interaction, custom wake words, and low-latency recognition.\n Features\n Integrated ESP32-S3 main controller\n 6-axis sensor system\n 8MB Flash and 8MB PSRAM\n IR transmitter control capability\n Expandable pins and interfaces\n Full-duplex I2S audio\n 24-bit audio codec\n MEMS digital microphone\n Class-D amplifier (1W @ 8Ω speaker)\n Supports XiaoZhi Voice, OpenAI Voice Assistant, and more\n AI speech recognition\n Cloud-edge collaboration and model management\n Edge AI inference\n Includes\n 1 x AtomS3R\n 1 x Atomic Voice Base\n Applications\n Voice assistant\n Smart home\n Specifications\n Specification \n Parameter \n SoC \n ESP32-S3-PICO-1-N8R8 @ Xtensa® 32-bit LX7 dual-core processor, clock frequency 240MHz \n USB \n USB OTG, USB Serial/JTAG \n Flash \n 8MB \n PSRAM \n 8MB \n Wi-Fi \n 2.4 GHz Wi-Fi \n TFT Driver \n ST7735 \n Color IPS Resolution \n 128 x 128 \n 6-Axis IMU (BMI270) ",
+    "variants": [
+      {
+        "sku": "K147-V1B",
+        "title": "Default Title",
+        "price": "21.00",
+        "available": true
+      }
+    ],
+    "priceRange": {
+      "min": 21,
+      "max": 21,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/1_a29bcd71-3b3f-4634-a541-12e6e4c91274.webp?v=1797069129",
+    "url": "https://shop.m5stack.com/products/atoms3r-ai-chatbot-kit-8mb-psram-v1b",
     "docs": null,
     "connectivity": {
       "grove": [],
@@ -5524,7 +5559,7 @@
         "sku": "C126-EXT",
         "title": "Default Title",
         "price": "14.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -5851,7 +5886,7 @@
     "handle": "bala2-esp32-self-balancing-robot-kit",
     "shopifyId": 5662562287780,
     "title": "BALA2 ESP32 Self-balancing Robot Kit",
-    "eol": true,
+    "eol": false,
     "sku": "K014-C",
     "category": "kit",
     "formFactor": "STANDALONE",
@@ -6628,7 +6663,7 @@
         "sku": "M120",
         "title": "Default Title",
         "price": "10.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -8219,7 +8254,7 @@
         "sku": "U205",
         "title": "Default Title",
         "price": "7.50",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -8679,7 +8714,7 @@
         "sku": "U104",
         "title": "Default Title",
         "price": "45.90",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -8801,7 +8836,7 @@
     "handle": "com-gsm-module-sim800c",
     "shopifyId": 5479822491812,
     "title": "COM.GSM 2G Communication Module(SIM800C)",
-    "eol": true,
+    "eol": false,
     "sku": "M031-D",
     "category": "module",
     "formFactor": "MODULE",
@@ -8849,7 +8884,7 @@
     "handle": "com-lorawan-module-868mhz-asr6501",
     "shopifyId": 5533181739172,
     "title": "COM.LoRaWAN Module 868MHz (ASR6501)",
-    "eol": true,
+    "eol": false,
     "sku": "M031-C",
     "category": "module",
     "formFactor": "MODULE",
@@ -8988,7 +9023,7 @@
     "handle": "com-lte-data-modulea7600c",
     "shopifyId": 5583888122020,
     "title": "COM.LTE Data Module(A7600C1)",
-    "eol": true,
+    "eol": false,
     "sku": "M031-E",
     "category": "module",
     "formFactor": "MODULE",
@@ -9645,7 +9680,7 @@
     "handle": "dac-unit",
     "shopifyId": 1760140427354,
     "title": "DAC Converter Digital to Analog I2C Unit (MCP4725)",
-    "eol": true,
+    "eol": false,
     "sku": "U012",
     "category": "unit",
     "formFactor": "UNIT",
@@ -9786,7 +9821,7 @@
     "handle": "development-board-watch-kit-excluding-core",
     "shopifyId": 1919725043802,
     "title": "Development Board Watch Kit (Excluding Core)",
-    "eol": true,
+    "eol": false,
     "sku": "K009-F",
     "category": "kit",
     "formFactor": "STANDALONE",
@@ -9986,8 +10021,7 @@
     "category": "accessory",
     "formFactor": "ACCESSORY",
     "subcategories": [
-      "accessories",
-      "m5stack-new-arrival"
+      "accessories"
     ],
     "tags": [
       "ACCESSORIES-DISPLAY"
@@ -10116,7 +10150,7 @@
         "sku": "M128",
         "title": "Default Title",
         "price": "19.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -11100,7 +11134,7 @@
         "sku": "U195",
         "title": "Default Title",
         "price": "6.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -11709,7 +11743,7 @@
         "sku": "U203",
         "title": "Default Title",
         "price": "11.50",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -12322,7 +12356,7 @@
     "handle": "gps-module",
     "shopifyId": 1760137576538,
     "title": "GPS Module with Internal & External Antenna (u-blox NEO-M8N)",
-    "eol": true,
+    "eol": false,
     "sku": "M003",
     "category": "module",
     "formFactor": "MODULE",
@@ -12370,7 +12404,7 @@
     "handle": "gps-module-v2-0-with-external-antenna-at6668",
     "shopifyId": 8673507246337,
     "title": "GPS Module v2.0 with External Antenna (AT6668)",
-    "eol": true,
+    "eol": false,
     "sku": "M003-V2",
     "category": "module",
     "formFactor": "MODULE",
@@ -13991,7 +14025,7 @@
     "handle": "joystick-module",
     "shopifyId": 1760139706458,
     "title": "Joystick Panel for M5 FACES",
-    "eol": true,
+    "eol": false,
     "sku": "A007",
     "category": "accessory",
     "formFactor": "ACCESSORY",
@@ -14144,7 +14178,7 @@
         "sku": "U133-V11",
         "title": "Default Title",
         "price": "15.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -14212,7 +14246,7 @@
     "handle": "lan-module",
     "shopifyId": 1760138526810,
     "title": "LAN Module with W5500",
-    "eol": true,
+    "eol": false,
     "sku": "K012-B",
     "category": "module",
     "formFactor": "MODULE",
@@ -14815,7 +14849,7 @@
     "handle": "lora-module",
     "shopifyId": 1760137674842,
     "title": "LoRa Module (433MHz)",
-    "eol": true,
+    "eol": false,
     "sku": "M005",
     "category": "module",
     "formFactor": "MODULE",
@@ -15927,7 +15961,7 @@
         "sku": "A014-C",
         "title": "Default Title",
         "price": "13.50",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -16125,7 +16159,7 @@
     "handle": "m5go-iot-starter-kit-stem-education",
     "shopifyId": 1760134234202,
     "title": "M5GO IoT Starter Kit",
-    "eol": true,
+    "eol": false,
     "sku": "K006",
     "category": "controller",
     "formFactor": "CORE_HOST",
@@ -16700,7 +16734,7 @@
     "handle": "m5stack-atom-lite-lcd-display-driver-kit",
     "shopifyId": 7661751206145,
     "title": "M5Stack Atom Lite - LCD Display Driver Kit",
-    "eol": true,
+    "eol": false,
     "sku": "K115-B",
     "category": "atomic-base",
     "formFactor": "ATOMIC_BASE",
@@ -16784,17 +16818,15 @@
     "handle": "m5stack-audio-module-es8388",
     "shopifyId": 8776881111297,
     "title": "M5Stack Audio Module (ES8388)",
-    "eol": false,
+    "eol": true,
     "sku": "M144",
     "category": "module",
     "formFactor": "MODULE",
-    "subcategories": [
-      "for-stack"
-    ],
+    "subcategories": [],
     "tags": [
-      "MODULE"
+      "EOL"
     ],
-    "descriptionText": "Module Audio is an audio-interaction expansion module for M5Stack, built on the ES8388 audio codec solution. It offers dual 3.5 mm jacks ( TRS audio jack supports only input, while TRRS combo jack supports both microphone input and headphone playback.) to fulfill various recording and stereo playback needs. An onboard STM32G030F6P6 microcontroller handles TRRS jack insertion detection and drives WS2812C RGB LEDs. Register configuration enables automatic switching between CTIA (American) and OMTP (International) wiring standards, ensuring compatibility with most headsets featuring integrated microphones. This module is ideal for smart voice, interactive art, educational entertainment, portable recording, and other audio applications.\n Features\n STM32G030F6P6 MCU control\n High-fidelity audio codec\n Dual-channel microphone input\n TRS + TRRS dual 3.5 mm jacks\n CTIA/OMTP wiring standard switching\n WS2812C RGB status LEDs\n Supported development platforms\n UiFlow1\n UiFlow2\n Arduino IDE\n Includes\n 1 × Module Audio\n Applications\n Smart speakers\n Voice recognition\n Educational entertainment\n Interactive art installations\n Specifications\n Specification \n Parameter \n MCU \n STM32G030F6P6, I2C Communication @0x33 \n Audio Codec \n ES8388, I2C Communication @0x10 \n Audio I/O \n 2-channel mic input, 1-channel stereo headphone output \n Jack Types \n 1 × TRS (mic-only), 1 × TRRS (mic + headphone) \n Status LEDs \n 3 × WS2812C_2020 \n Headset Standard \n CTIA / OMTP \n Operating Current \n DC 3.3 V @ 23.",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) .\n Description\n Module Audio is an audio-interaction expansion module for M5Stack, built on the ES8388 audio codec solution. It offers dual 3.5 mm jacks ( TRS audio jack supports only input, while TRRS combo jack supports both microphone input and headphone playback.) to fulfill various recording and stereo playback needs. An onboard STM32G030F6P6 microcontroller handles TRRS jack insertion detection and drives WS2812C RGB LEDs. Register configuration enables automatic switching between CTIA (American) and OMTP (International) wiring standards, ensuring compatibility with most headsets featuring integrated microphones. This module is ideal for smart voice, interactive art, educational entertainment, portable recording, and other audio applications.\n Features\n STM32G030F6P6 MCU control\n High-fidelity audio codec\n Dual-channel microphone input\n TRS + TRRS dual 3.5 mm jacks\n CTIA/OMTP wiring standard switching\n WS2812C RGB status LEDs\n Supported development platforms\n UiFlow1\n UiFlow2\n Arduino IDE\n Includes\n 1 × Module Audio\n Applications\n Smart speakers\n Voice recognition\n Educational entertainment\n Interactive art installations\n Specifications\n Specification \n Parameter \n MCU \n STM32G030F6P6, I2C Communication @0x33 \n Audio Codec \n ES8388, I2C Communication @0x10 \n Audio I/O \n 2-channel mic input, 1-channel stereo headphone output \n Jack Types \n 1 × TRS (mic-only), 1 × TRRS (mic + headphone) \n Status LEDs \n 3 × WS2812C_2",
     "variants": [
       {
         "sku": "M144",
@@ -17023,7 +17055,7 @@
         "sku": "U202",
         "title": "Default Title",
         "price": "22.90",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -17203,7 +17235,7 @@
     "handle": "m5stack-cardputer-kit-w-m5stamps3",
     "shopifyId": 8056693620993,
     "title": "M5Stack Cardputer Kit w/ M5StampS3",
-    "eol": true,
+    "eol": false,
     "sku": "K132",
     "category": "controller",
     "formFactor": "STAMP_HOST",
@@ -17298,7 +17330,7 @@
         "sku": "M146",
         "title": "Default Title",
         "price": "10.95",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -17531,16 +17563,13 @@
     "title": "M5Stack Core2 ESP32 IoT Development Kit",
     "eol": true,
     "sku": "K010",
-    "category": "controller",
-    "formFactor": "CORE_HOST",
-    "subcategories": [
-      "controllers"
-    ],
+    "category": "kit",
+    "formFactor": "STANDALONE",
+    "subcategories": [],
     "tags": [
-      "CORE",
-      "ESP32"
+      "EOL"
     ],
-    "descriptionText": "Product Status Notice This product is EOL (End of Life) . The quantities currently available are the last remaining stock and will not be replenished once sold out. \n Description\n Core2 is the second generation main unit in the M5Stack development kit series, further enhancing the functionality of the original first-generation main unit with more comprehensive hardware features. The core controller Core2 is equipped with ESP32-D0WDQ6-V3 , featuring two independently controllable Xtensa® 32-bit LX6 processors with a main frequency of up to 240 MHz, supporting Wi-Fi functionality. It has onboard 16MB Flash and 8MB PSRAM , and programs can be downloaded via the USB Type-C interface. Its powerful configuration meets the resource demands of complex applications. The front is equipped with a 2.0-inch integrated capacitive touch screen, providing users with a smoother human-computer interaction experience.\n The body has a built-in vibration motor , providing haptic feedback and vibration alert functions. The built-in RTC module provides precise timing functionality. The power section is equipped with an AXP192 power management chip that effectively controls the power consumption of the body, with a built-in green power indicator light. The body also includes a microSD slot and a speaker. To ensure higher quality sound effects, it uses a power amplifier chip with an I2S digital audio interface, effectively preventing signal distortion. The left side and bottom of the body have indepe",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . \n Please order the new version:\n M5Stack Core2 ESP32 IoT Development Kit v1.3\n Description\n Core2 is the second generation main unit in the M5Stack development kit series, further enhancing the functionality of the original first-generation main unit with more comprehensive hardware features. The core controller Core2 is equipped with ESP32-D0WDQ6-V3 , featuring two independently controllable Xtensa® 32-bit LX6 processors with a main frequency of up to 240 MHz, supporting Wi-Fi functionality. It has onboard 16MB Flash and 8MB PSRAM , and programs can be downloaded via the USB Type-C interface. Its powerful configuration meets the resource demands of complex applications. The front is equipped with a 2.0-inch integrated capacitive touch screen, providing users with a smoother human-computer interaction experience.\n The body has a built-in vibration motor , providing haptic feedback and vibration alert functions. The built-in RTC module provides precise timing functionality. The power section is equipped with an AXP192 power management chip that effectively controls the power consumption of the body, with a built-in green power indicator light. The body also includes a microSD slot and a speaker. To ensure higher quality sound effects, it uses a power amplifier chip with an I2S digital audio interface, effectively preventing signal distortion. The left side and bottom of the body have independent power and reset (RST) b",
     "variants": [
       {
         "sku": "K010",
@@ -17580,7 +17609,7 @@
     "handle": "m5stack-core2-esp32-iot-development-kit-for-aws-iot-edukit",
     "shopifyId": 6133767635116,
     "title": "M5Stack Core2 ESP32 IoT Development Kit for AWS IoT Kit",
-    "eol": true,
+    "eol": false,
     "sku": "K010-AWS",
     "category": "controller",
     "formFactor": "CORE_HOST",
@@ -17634,22 +17663,19 @@
     "title": "M5Stack Core2 ESP32 IoT Development Kit V1.1",
     "eol": true,
     "sku": "K010-V11",
-    "category": "controller",
-    "formFactor": "CORE_HOST",
-    "subcategories": [
-      "controllers"
-    ],
+    "category": "kit",
+    "formFactor": "STANDALONE",
+    "subcategories": [],
     "tags": [
-      "CORE",
-      "ESP32"
+      "EOL"
     ],
-    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . The quantities currently available are the last remaining stock and will not be replenished once sold out.\n Description\n Core2 v1.1 is the iterative version of the second-generation host in the M5Stack development kit series, further enhancing the functionality based on the original generation host. It features a power management chip solution of AXP2101+INA3221, offering more comprehensive hardware functions, adding an RTC battery to meet the needs of low-power applications and precise timing functions. Its core controller is equipped with an ESP32-D0WDQ6-V3, featuring two independently controllable Xtensa® 32-bit LX6 processors, with a main frequency of up to 240Mhz, supporting WiFi functionality, and onboard 16MB Flash and 8MB PSRAM. Programs can be downloaded via the TYPE-C interface, and the robust configuration meets the resource demands of complex applications. The front is equipped with a 2.0-inch integrated capacitive touch screen, providing users with a smoother human-computer interaction experience.\n The body has a built-in vibration motor, providing tactile feedback and vibration alert functions. The built-in RTC module and battery dedicated to RTC power supply offer precise timing functions. The power section features an AXP2101 power management chip for effective control of body power consumption, with a built-in blue power indicator light. Additionally, the body is equipped with a TF-card (microSD) slot",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . \n Please order the new version:\n M5Stack Core2 ESP32 IoT Development Kit v1.3\n Description\n Core2 v1.1 is the iterative version of the second-generation host in the M5Stack development kit series, further enhancing the functionality based on the original generation host. It features a power management chip solution of AXP2101+INA3221, offering more comprehensive hardware functions, adding an RTC battery to meet the needs of low-power applications and precise timing functions. Its core controller is equipped with an ESP32-D0WDQ6-V3, featuring two independently controllable Xtensa® 32-bit LX6 processors, with a main frequency of up to 240Mhz, supporting WiFi functionality, and onboard 16MB Flash and 8MB PSRAM. Programs can be downloaded via the TYPE-C interface, and the robust configuration meets the resource demands of complex applications. The front is equipped with a 2.0-inch integrated capacitive touch screen, providing users with a smoother human-computer interaction experience.\n The body has a built-in vibration motor, providing tactile feedback and vibration alert functions. The built-in RTC module and battery dedicated to RTC power supply offer precise timing functions. The power section features an AXP2101 power management chip for effective control of body power consumption, with a built-in blue power indicator light. Additionally, the body is equipped with a TF-card (microSD) slot and speaker. To ensure highe",
     "variants": [
       {
         "sku": "K010-V11",
         "title": "Default Title",
         "price": "46.90",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -17956,6 +17982,46 @@
     }
   },
   {
+    "handle": "m5stack-cores3-lite-esp32s3-iot-dev-kit-v1b",
+    "shopifyId": 9862785466625,
+    "title": "M5Stack CoreS3 Lite ESP32S3 IoT Dev Kit V1B",
+    "eol": false,
+    "sku": "K128-LITE-V1B",
+    "category": "controller",
+    "formFactor": "CORE_HOST",
+    "subcategories": [
+      "controllers",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "CORE",
+      "ESP32-S3"
+    ],
+    "descriptionText": "CoreS3-Lite is a programmable IoT controller with rich peripherals. It adopts the ESP32-S3 as its core controller and features a 240MHz Xtensa® 32-bit LX7 dual-core processor, 16MB Flash, and 8MB PSRAM. The front integrates a 2.0\" capacitive touch IPS display, along with a 0.3MP GC0308 camera and an LTR-553ALS-WA proximity sensor, enabling basic face detection and recognition applications. The built-in BMI270 6-axis IMU provides more interaction possibilities. Based on the AXP2101 power management IC and BM8563 RTC, it supports real-time power monitoring and low-power timed wake-up. For audio interaction, it provides a high-fidelity 16-bit I2S amplifier AW88298 with a 1W speaker, and an ES7210 audio codec with dual-microphone input for full-duplex audio interaction. It also includes a microSD card slot for development and data storage. The built-in 200mAh lithium battery and magnetic back cover make installation and fixation convenient. It is suitable for smart home control, desktop robot companions, and other application scenarios.\n Features\n Based on the ESP32-S3 main controller\n 240MHz Xtensa® 32-bit LX7 dual-core\n 2.4 GHz Wi-Fi\n 16MB Flash + 8MB PSRAM\n 2.0\" LCD capacitive touchscreen, 320 x 240 resolution\n 0.3MP camera (GC0308)\n Integrated digital ambient light and proximity sensor: LTR-553ALS-WA\n 6-axis IMU (BMI270)\n AXP2101 power management\n BM8563 RTC low-power timed wake-up design\n AW88298 16-bit I2S amplifier + 1W speaker\n ES7210 codec + dual-microphone array\n microS",
+    "variants": [
+      {
+        "sku": "K128-LITE-V1B",
+        "title": "Default Title",
+        "price": "44.00",
+        "available": true
+      }
+    ],
+    "priceRange": {
+      "min": 44,
+      "max": 44,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/K128-LITE-V1B_M5Stack_CoreS3_Lite_ESP32S3_IoT_Dev_Kit_V1B_1.webp?v=1797230765",
+    "url": "https://shop.m5stack.com/products/m5stack-cores3-lite-esp32s3-iot-dev-kit-v1b",
+    "docs": null,
+    "connectivity": {
+      "grove": [],
+      "interfaces": [],
+      "i2cAddress": null,
+      "source": "unknown"
+    }
+  },
+  {
     "handle": "m5stack-cores3-se-iot-controller-w-o-battery-bottom",
     "shopifyId": 8443524546817,
     "title": "M5Stack CoreS3 SE IoT Controller without Battery Bottom",
@@ -18144,7 +18210,7 @@
         "sku": "K134-V11",
         "title": "Default Title",
         "price": "24.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -18172,7 +18238,7 @@
     "handle": "m5stack-din-meter-w-m5stamps3",
     "shopifyId": 8217999507713,
     "title": "M5Stack Din Meter w/ M5StampS3",
-    "eol": true,
+    "eol": false,
     "sku": "K134",
     "category": "controller",
     "formFactor": "STAMP_HOST",
@@ -19884,7 +19950,7 @@
         "sku": "K145",
         "title": "With NP-F550 Battery",
         "price": "60.00",
-        "available": true
+        "available": false
       },
       {
         "sku": "C145",
@@ -20763,16 +20829,15 @@
     "formFactor": "ACCESSORY",
     "subcategories": [],
     "tags": [
-      "DRONE",
-      "ESP32-S3"
+      "EOL"
     ],
-    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . The quantities currently available are the last remaining stock and will not be replenished once sold out.\n Description\n M5Stamp Fly is a programmable open-source quadcopter kit based on the Stamp-S3 as the main controller. It integrates a BMI270 6-axis gyroscope and a BMM150 3-axis magnetometer for attitude and direction detection, a BMP280 barometric pressure sensor, and dual VL53L3 distance sensors to achieve precise altitude hold and obstacle avoidance. A buzzer, reset button, and WS2812 RGB LED are used for interaction and status indication. It is equipped with a 300mAh high-voltage power battery and four high-speed coreless motors. The onboard INA3221AIRGVR monitors current and voltage in real time, and two reserved Grove interfaces allow easy expansion of additional sensors and peripherals. The product comes preloaded with factory test firmware and works with the Atom JoyStick as a remote controller. Communication is implemented via the ESP-NOW protocol, allowing users to choose between automatic or manual modes to easily achieve functions such as fixed-point flight and flips. The firmware source code is open source. This product is suitable for education, scientific research, and various UAV development projects.\n Charging Notice\n Insert the battery into the Atom Joystick charging slot for charging. Connect the data cable to the Atom Joystick to start charging.\n Battery Maintenance\n 1. Under load, do not disch",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) . \n Please order the new version:\n M5Stamp Fly v1.1 with M5StampS3A\n Description\n M5Stamp Fly is a programmable open-source quadcopter kit based on the Stamp-S3 as the main controller. It integrates a BMI270 6-axis gyroscope and a BMM150 3-axis magnetometer for attitude and direction detection, a BMP280 barometric pressure sensor, and dual VL53L3 distance sensors to achieve precise altitude hold and obstacle avoidance. A buzzer, reset button, and WS2812 RGB LED are used for interaction and status indication. It is equipped with a 300mAh high-voltage power battery and four high-speed coreless motors. The onboard INA3221AIRGVR monitors current and voltage in real time, and two reserved Grove interfaces allow easy expansion of additional sensors and peripherals. The product comes preloaded with factory test firmware and works with the Atom JoyStick as a remote controller. Communication is implemented via the ESP-NOW protocol, allowing users to choose between automatic or manual modes to easily achieve functions such as fixed-point flight and flips. The firmware source code is open source. This product is suitable for education, scientific research, and various UAV development projects.\n Charging Notice\n Insert the battery into the Atom Joystick charging slot for charging. Connect the data cable to the Atom Joystick to start charging.\n Battery Maintenance\n 1. Under load, do not discharge the battery below 3V per cell.\n2. Do",
     "variants": [
       {
         "sku": "K138",
         "title": "Default Title",
         "price": "49.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -20841,8 +20906,7 @@
     "category": "stamp-accessory",
     "formFactor": "ACCESSORY",
     "subcategories": [
-      "for-stamp",
-      "m5stack-new-arrival"
+      "for-stamp"
     ],
     "tags": [
       "FOR-STAMP-WIRELESS"
@@ -21276,7 +21340,7 @@
         "sku": "S016",
         "title": "Default Title",
         "price": "6.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -21493,6 +21557,48 @@
       "interfaces": [
         "I2C",
         "UART",
+        "GPIO"
+      ],
+      "i2cAddress": null,
+      "source": "extracted"
+    }
+  },
+  {
+    "handle": "m5stamps3-mini",
+    "shopifyId": 9856550928641,
+    "title": "M5StampS3 Mini",
+    "eol": false,
+    "sku": "S018",
+    "category": "controller",
+    "formFactor": "STAMP_HOST",
+    "subcategories": [
+      "controllers",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "ESP32-S3",
+      "STAMP"
+    ],
+    "descriptionText": "Stamp-S3 Mini is a compact embedded controller module featuring the ESP32-S3-PICO-1-N8R8 as its main controller, paired with an Xtensa® 32-bit LX7 dual-core processor, 2.4 GHz Wi-Fi support, 8MB Flash, and 8MB PSRAM. The module offers flexible power options through its integrated USB Type-C interface and battery charging IC, supporting DC 5V, 3.3V, and battery power. Its dual-row hybrid layout provides abundant GPIO resources in a compact form factor: 2.54mm through-hole pads on the inner edge are compatible with standard pin headers, while 1.27mm stamp half-hole pads on the outer edge support reflow soldering, making it easy to connect peripherals and expand functionality. Balancing a compact size with expansion capability, the module helps developers efficiently complete prototype validation and product implementation for IoT terminals such as smart home devices, industrial sensing nodes, and wearables.\n Features\n ESP32-S3-PICO-1-N8R8 main controller\n Xtensa® 32-bit LX7 dual-core processor, up to 240MHz\n 8MB Flash + 8MB PSRAM\n Wireless connectivity\n 2.4 GHz Wi-Fi\n Interface and hardware design\n USB Type-C interface\n Inner 2.54mm through-hole pads, compatible with standard pin headers\n Outer 1.27mm stamp half-hole pads, support reflow soldering\n Onboard FPC 0.5mm-12P connector\n IPEX-1 antenna connector\n Status indicators\n RED: Charging indicator (blinks while charging; when fully charged or no battery is connected, remains on for 52s and then turns off)\n BLUE: G0 / BOOT indi",
+    "variants": [
+      {
+        "sku": "S018",
+        "title": "Default Title",
+        "price": "7.25",
+        "available": true
+      }
+    ],
+    "priceRange": {
+      "min": 7.25,
+      "max": 7.25,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/S018_M5StampS3_Mini_1.webp?v=1796956108",
+    "url": "https://shop.m5stack.com/products/m5stamps3-mini",
+    "docs": null,
+    "connectivity": {
+      "grove": [],
+      "interfaces": [
         "GPIO"
       ],
       "i2cAddress": null,
@@ -21850,7 +21956,7 @@
     "handle": "m5stickc-adc-hat-ads1100",
     "shopifyId": 1880518852698,
     "title": "M5StickC ADC HAT ADS1100",
-    "eol": true,
+    "eol": false,
     "sku": "U069",
     "category": "hat",
     "formFactor": "HAT",
@@ -21997,7 +22103,7 @@
     "handle": "m5stickc-dac-hat-mcp4725",
     "shopifyId": 1880518983770,
     "title": "M5StickC DAC HAT MCP4725",
-    "eol": true,
+    "eol": false,
     "sku": "U068",
     "category": "hat",
     "formFactor": "HAT",
@@ -25077,7 +25183,7 @@
         "sku": "U119",
         "title": "Default Title",
         "price": "10.95",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -25189,19 +25295,17 @@
     "handle": "paperdiy-assembly-kit-esp32-s3",
     "shopifyId": 9590397927681,
     "title": "PaperDIY Assembly Kit (ESP32-S3)",
-    "eol": false,
+    "eol": true,
     "sku": "K159",
-    "category": "controller",
-    "formFactor": "CORE_HOST",
+    "category": "kit",
+    "formFactor": "STANDALONE",
     "subcategories": [
-      "controllers",
       "m5stack-new-arrival"
     ],
     "tags": [
-      "E-PAPER",
-      "ESP32-S3"
+      "EOL"
     ],
-    "descriptionText": "PaperDIY Assembly Kit is a DIY e-paper development board kit that includes a main control board, an e-paper display, and a 140mAh lithium battery, with hardware assembly completed by the user. The main control board uses the ESP32-S3R8 core, featuring a standard 16MB Flash + 8MB PSRAM memory combination and supporting 2.4 GHz Wi-Fi connectivity. The kit is equipped with a 4.7\" e-paper display with a resolution of 960×540, supporting 16-level grayscale display. It has an onboard battery connector, a microSD card slot, and a USB Type-C interface. The open structure allows users to design their own peripheral structures, making it suitable for building desktop information displays, electronic labels, maker DIY projects, and embedded hardware development experiments.\n Attention\n This screen does not support touch functionality.\n Features\n ESP32-S3R8 core:\n 16MB Flash\n 8MB PSRAM\n 2.4 GHz Wi-Fi\n 4.7\" e-paper display, 960×540 resolution\n 16-level grayscale display\n Onboard DC 3.7V battery connector, includes a 140mAh lithium battery\n microSD card slot\n Low-power power management design\n Includes\n 1 x PaperDIY (e-paper display + main control board + 140mAh battery + acrylic screen pressure plate)\n Applications\n Electronic DIY creative projects\n DIY desktop information display\n Custom electronic labels, signage\n Hardware development learning and experiments\n Specifications\n Specification \n Parameter \n SoC \n ESP32-S3-WROOM-1-N16R8 @ Xtensa® 32-bit LX7 dual-core processor, 240MHz \n Flas",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) .\n Description\n PaperDIY Assembly Kit is a DIY e-paper development board kit that includes a main control board, an e-paper display, and a 140mAh lithium battery, with hardware assembly completed by the user. The main control board uses the ESP32-S3R8 core, featuring a standard 16MB Flash + 8MB PSRAM memory combination and supporting 2.4 GHz Wi-Fi connectivity. The kit is equipped with a 4.7\" e-paper display with a resolution of 960×540, supporting 16-level grayscale display. It has an onboard battery connector, a microSD card slot, and a USB Type-C interface. The open structure allows users to design their own peripheral structures, making it suitable for building desktop information displays, electronic labels, maker DIY projects, and embedded hardware development experiments.\n Attention\n This screen does not support touch functionality.\n Features\n ESP32-S3R8 core:\n 16MB Flash\n 8MB PSRAM\n 2.4 GHz Wi-Fi\n 4.7\" e-paper display, 960×540 resolution\n 16-level grayscale display\n Onboard DC 3.7V battery connector, includes a 140mAh lithium battery\n microSD card slot\n Low-power power management design\n Includes\n 1 x PaperDIY (e-paper display + main control board + 140mAh battery + acrylic screen pressure plate)\n Applications\n Electronic DIY creative projects\n DIY desktop information display\n Custom electronic labels, signage\n Hardware development learning and experiments\n Specifications\n Specification \n Parameter \n SoC \n ESP32",
     "variants": [
       {
         "sku": "K159",
@@ -25229,19 +25333,17 @@
     "handle": "paperdiy-complete-kit-esp32-s3",
     "shopifyId": 9590398943489,
     "title": "PaperDIY Complete Kit (ESP32-S3)",
-    "eol": false,
+    "eol": true,
     "sku": "K159-B",
-    "category": "controller",
-    "formFactor": "CORE_HOST",
+    "category": "kit",
+    "formFactor": "STANDALONE",
     "subcategories": [
-      "controllers",
       "m5stack-new-arrival"
     ],
     "tags": [
-      "E-PAPER",
-      "ESP32-S3"
+      "EOL"
     ],
-    "descriptionText": "PaperDIY Complete Kit is an e-paper development board kit that comes standard with a main control board, an e-paper display, and a 3D-printed enclosure, with hardware assembly completed at the factory. The main control board adopts the ESP32-S3R8 core controller and comes standard with a 16MB Flash + 8MB PSRAM memory combination, supporting 2.4 GHz Wi-Fi connectivity. The kit is equipped with a 4.7\" e-paper display with a resolution of 960×540, supporting 16-level grayscale display. It features an onboard battery connector, a microSD card slot, and a USB Type-C port, with a built-in 140mAh battery. Open-source model files are included, allowing users to re-produce the enclosure or independently modify the design. It is suitable for building desktop information displays, electronic labels, maker DIY projects, and embedded hardware development experiments.\n Attention\n This screen does not support touch functionality.\n Features\n ESP32-S3R8 core controller:\n 16MB Flash\n 8MB PSRAM\n 2.4 GHz Wi-Fi\n 4.7\" e-paper display, 960×540 resolution\n 16-level grayscale display\n Onboard DC 3.7V battery connector, built-in 140mAh battery\n microSD card slot\n Low-power power management design\n Comes standard with a 3D-printed enclosure; the enclosure model is open-source, supporting re-printing and custom modifications\n Includes\n 1 x PaperDIY (E-Paper + Main Control Board + 140mAh Battery + Acrylic Screen Pressure Plate, Pre-installed 3D-Printed Enclosure)\n Applications\n Electronic DIY creative pr",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) .\n Description\n PaperDIY Complete Kit is an e-paper development board kit that comes standard with a main control board, an e-paper display, and a 3D-printed enclosure, with hardware assembly completed at the factory. The main control board adopts the ESP32-S3R8 core controller and comes standard with a 16MB Flash + 8MB PSRAM memory combination, supporting 2.4 GHz Wi-Fi connectivity. The kit is equipped with a 4.7\" e-paper display with a resolution of 960×540, supporting 16-level grayscale display. It features an onboard battery connector, a microSD card slot, and a USB Type-C port, with a built-in 140mAh battery. Open-source model files are included, allowing users to re-produce the enclosure or independently modify the design. It is suitable for building desktop information displays, electronic labels, maker DIY projects, and embedded hardware development experiments.\n Attention\n This screen does not support touch functionality.\n Features\n ESP32-S3R8 core controller:\n 16MB Flash\n 8MB PSRAM\n 2.4 GHz Wi-Fi\n 4.7\" e-paper display, 960×540 resolution\n 16-level grayscale display\n Onboard DC 3.7V battery connector, built-in 140mAh battery\n microSD card slot\n Low-power power management design\n Comes standard with a 3D-printed enclosure; the enclosure model is open-source, supporting re-printing and custom modifications\n Includes\n 1 x PaperDIY (E-Paper + Main Control Board + 140mAh Battery + Acrylic Screen Pressure Plate, Pre-",
     "variants": [
       {
         "sku": "K159-B",
@@ -26420,7 +26522,7 @@
         "sku": "M139",
         "title": "Default Title",
         "price": "18.95",
-        "available": false
+        "available": true
       }
     ],
     "priceRange": {
@@ -26467,7 +26569,7 @@
         "sku": "A146-B",
         "title": "50cm (2pcs a pack)",
         "price": "12.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -27881,7 +27983,7 @@
         "sku": "U137",
         "title": "Default Title",
         "price": "48.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -28426,8 +28528,7 @@
     "category": "accessory",
     "formFactor": "ACCESSORY",
     "subcategories": [
-      "accessories",
-      "m5stack-new-arrival"
+      "accessories"
     ],
     "tags": [
       "ACCESSORIES-CAMERA"
@@ -28494,6 +28595,48 @@
       "interfaces": [],
       "i2cAddress": null,
       "source": "unknown"
+    }
+  },
+  {
+    "handle": "stamps3-mini-dip-with-pin-header",
+    "shopifyId": 9856552141057,
+    "title": "StampS3 Mini DIP with Pin Header",
+    "eol": false,
+    "sku": "S018-DIP",
+    "category": "controller",
+    "formFactor": "STAMP_HOST",
+    "subcategories": [
+      "controllers",
+      "m5stack-new-arrival"
+    ],
+    "tags": [
+      "ESP32-S3",
+      "STAMP"
+    ],
+    "descriptionText": "Stamp-S3 Mini DIP is a compact embedded controller module featuring the ESP32-S3-PICO-1-N8R8 as its main controller, paired with an Xtensa® 32-bit LX7 dual-core processor, 2.4 GHz Wi-Fi support, 8MB Flash, and 8MB PSRAM. The module offers flexible power options through its integrated USB Type-C interface and battery charging IC, supporting DC 5V, 3.3V, and battery power. Its dual-row hybrid layout provides abundant GPIO resources in a compact form factor: 2.54mm through-hole pads on the inner edge are compatible with standard pin headers, while 1.27mm stamp half-hole pads on the outer edge support reflow soldering. The module also includes two 2.54-7P standard pin headers and a pre-soldered 0.5mm-12P FPC connector , making it easy to connect various peripherals and expand functionality. Balancing a compact size with hardware expandability, the module helps developers efficiently complete prototype validation and product implementation for IoT terminals such as smart home devices, industrial sensing nodes, and wearables.\n Features\n ESP32-S3-PICO-1-N8R8 main controller\n Xtensa® 32-bit LX7 dual-core processor, up to 240MHz\n 8MB Flash + 8MB PSRAM\n Wireless connectivity\n 2.4 GHz Wi-Fi\n Interface and hardware design\n USB Type-C interface\n Inner 2.54mm through-hole pads, compatible with standard pin headers\n Outer 1.27mm stamp half-hole pads, support reflow soldering\n Pre-soldered FPC 0.5mm-12P connector\n IPEX-1 antenna connector\n Status indicators\n RED: Charging indicator (blinks w",
+    "variants": [
+      {
+        "sku": "S018-DIP",
+        "title": "Default Title",
+        "price": "7.50",
+        "available": true
+      }
+    ],
+    "priceRange": {
+      "min": 7.5,
+      "max": 7.5,
+      "currency": "USD"
+    },
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0056/7689/2250/files/S018-DIP_StampS3_Mini_DIP_with_Pin_Header_1.webp?v=1796956456",
+    "url": "https://shop.m5stack.com/products/stamps3-mini-dip-with-pin-header",
+    "docs": null,
+    "connectivity": {
+      "grove": [],
+      "interfaces": [
+        "GPIO"
+      ],
+      "i2cAddress": null,
+      "source": "extracted"
     }
   },
   {
@@ -28801,7 +28944,7 @@
     "handle": "stickv",
     "shopifyId": 1880410161242,
     "title": "M5StickV K210 AI Camera (Without Wifi)",
-    "eol": true,
+    "eol": false,
     "sku": "K027",
     "category": "unit",
     "formFactor": "UNIT",
@@ -29127,8 +29270,7 @@
     "category": "controller",
     "formFactor": "STANDALONE",
     "subcategories": [
-      "controllers",
-      "m5stack-new-arrival"
+      "controllers"
     ],
     "tags": [
       "Controllers-Others",
@@ -29141,7 +29283,7 @@
         "sku": "TP-01-A",
         "title": "Default Title",
         "price": "39.90",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -29545,7 +29687,7 @@
     "handle": "unit-cam-wi-fi-camera-ov2640",
     "shopifyId": 6659155034284,
     "title": "Unit Cam Wi-Fi Camera (OV2640)",
-    "eol": true,
+    "eol": false,
     "sku": "U109",
     "category": "unit",
     "formFactor": "UNIT",
@@ -29666,7 +29808,7 @@
     "handle": "unit-cams3-wi-fi-camera-ov2640",
     "shopifyId": 8128691503361,
     "title": "Unit CamS3 Wi-Fi Camera (OV2640)",
-    "eol": true,
+    "eol": false,
     "sku": "U174",
     "category": "unit",
     "formFactor": "UNIT",
@@ -29794,24 +29936,21 @@
     "handle": "unit-poe-with-esp32-p4",
     "shopifyId": 9043606601985,
     "title": "Unit PoE with ESP32-P4",
-    "eol": false,
+    "eol": true,
     "sku": "U213",
     "category": "unit",
     "formFactor": "UNIT",
-    "subcategories": [
-      "unit"
-    ],
+    "subcategories": [],
     "tags": [
-      "ESP32-P4",
-      "UNIT-ETHERNET"
+      "EOL"
     ],
-    "descriptionText": "Unit PoE‑P4 is a high‑performance PoE Ethernet embedded controller powered by the ESP32‑P4 SoC (RISC‑V 32‑bit dual‑core @ 360MHz + LP single‑core @ 40MHz). It integrates 16MB Flash and 32MB PSRAM , and features the built‑in IP101GRI Ethernet PHY supporting 10/100 Mbps communication. The device also supports PoE power delivery with a maximum output of 6W, and includes an onboard DC‑DC converter to supply system power, greatly simplifying power wiring in practical applications.\n It is equipped with a 24P FPC display expansion interface (MIPI DSI + TP + BL) and a 24P FPC camera interface (MIPI CSI), supporting high‑resolution display output and image capture. For peripheral expansion, it provides one USB Type‑C Host (USB 2.0) port for connecting U disks, HID devices, and other peripherals, plus one USB Type‑C (USB 2.0) port supporting OTG and firmware download for debugging. In addition, it features a Hat expansion interface, SDIO & ISP IO expansion interfaces, and a Grove interface, enabling flexible connection to a wide range of sensors and peripherals.\n The device also integrates an RGB indicator LED, an infrared transmitter circuit, and a user button to support status indication, local interaction, and infrared signal transmission. It is ideal for applications such as industrial HMI, PoE smart terminals, vision acquisition nodes, smart home controllers, and edge computing devices.\n Features\n ESP32-P4 main controller:\n 16MB Flash + 32MB PSRAM\n Peripheral interfaces:\n 1x 24P F",
+    "descriptionText": "Product Status Notice\n This product is EOL (End of Life) .\n Description\n Unit PoE‑P4 is a high‑performance PoE Ethernet embedded controller powered by the ESP32‑P4 SoC (RISC‑V 32‑bit dual‑core @ 360MHz + LP single‑core @ 40MHz). It integrates 16MB Flash and 32MB PSRAM , and features the built‑in IP101GRI Ethernet PHY supporting 10/100 Mbps communication. The device also supports PoE power delivery with a maximum output of 6W, and includes an onboard DC‑DC converter to supply system power, greatly simplifying power wiring in practical applications.\n It is equipped with a 24P FPC display expansion interface (MIPI DSI + TP + BL) and a 24P FPC camera interface (MIPI CSI), supporting high‑resolution display output and image capture. For peripheral expansion, it provides one USB Type‑C Host (USB 2.0) port for connecting U disks, HID devices, and other peripherals, plus one USB Type‑C (USB 2.0) port supporting OTG and firmware download for debugging. In addition, it features a Hat expansion interface, SDIO & ISP IO expansion interfaces, and a Grove interface, enabling flexible connection to a wide range of sensors and peripherals.\n The device also integrates an RGB indicator LED, an infrared transmitter circuit, and a user button to support status indication, local interaction, and infrared signal transmission. It is ideal for applications such as industrial HMI, PoE smart terminals, vision acquisition nodes, smart home controllers, and edge computing devices.\n Features\n ESP32-P4 ma",
     "variants": [
       {
         "sku": "U213",
         "title": "Default Title",
         "price": "21.50",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
@@ -30388,7 +30527,7 @@
         "sku": "A173",
         "title": "Default Title",
         "price": "3.95",
-        "available": true
+        "available": false
       }
     ],
     "priceRange": {
